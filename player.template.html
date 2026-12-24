@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exiles</title>
+<meta name="description" content="Radio and television from stations that are banned, blocked or jammed at home, playing live.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://cdn.jsdelivr.net; connect-src https:; media-src https: blob: data:; worker-src blob:; frame-src https://www.youtube-nocookie.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317212b'/%3E%3Cpath d='M4 22h24M7 22v-4M12 22v-4M17 22v-4M27 22v-4' stroke='%23edf0f2' stroke-width='2'/%3E%3Cpath d='M22 25V6' stroke='%23ff7a5c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{
+  --paper:#edf0f2; --ink:#17212b; --soft:#4b5965; --rule:#b4bfc7; --signal:#bd3019; --signal-ink:#fff;
+  --set:#17212b; --set-ink:#edf0f2; --set-soft:#aeb9c1; --set-rule:#4a5863; --set-signal:#ff8d73;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{--paper:#1b242c;--ink:#e8ecee;--soft:#aeb9c1;--rule:#4a5863;--signal:#ff8d73;--signal-ink:#1b242c;--set:#0f161c}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding:1rem 0 6rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.5 var(--sans);overflow-wrap:break-word}
+a{color:inherit;text-decoration-color:var(--signal);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-99rem;background:var(--ink);color:var(--paper);padding:.75rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+
+.mast{padding:1.1rem 1.25rem .6rem}
+h1{font:400 4.6rem/.85 var(--serif);letter-spacing:-.045em;margin:0 0 .7rem -.04em}
+.mast p{margin:0 0 .3rem;font:1.2rem/1.35 var(--serif);max-width:34ch}
+.mast .more{font:1rem/1 var(--sans);display:inline-flex;align-items:center;min-height:44px}
+
+/* the set */
+.set{background:var(--set);color:var(--set-ink)}
+.set a{text-decoration-color:var(--set-signal)}
+.set :focus-visible{outline-color:var(--set-signal)}
+.screen{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.screen video,.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:contain;background:#000}
+.face{position:absolute;inset:0;padding:clamp(1rem,4%,3rem);display:flex;flex-direction:column;justify-content:space-between;background:var(--set);border-bottom:1px solid var(--set-rule)}
+.face .where{margin:0;font-size:1rem;color:var(--set-soft)}
+.face .big{margin:0;font:400 clamp(2.4rem,7.5vw,7.2rem)/1.12 var(--serif);letter-spacing:-.02em;padding:.05em 0;text-wrap:balance}
+.face .big:not(:lang(en)){letter-spacing:0}
+.face .big[dir=rtl]{line-height:1.45}
+.face .state{margin:0;font-size:1.0625rem}
+.playing .face .state{color:var(--set-signal)}
+.set .controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.75rem clamp(1rem,2.5vw,1.75rem)}
+.set button{min-height:44px;min-width:44px;padding:0 .9rem;background:transparent;border:1px solid var(--set-soft);border-radius:2px}
+.set button:hover{background:var(--set-ink);color:var(--set)}
+#toggle{font-weight:600;min-width:6.4rem;background:var(--set-signal);color:#17212b;border-color:var(--set-signal)}
+#toggle:hover{background:var(--set-ink);border-color:var(--set-ink)}
+.now{display:none;margin:0;flex-basis:100%;font-size:.9375rem;line-height:1.35}
+#modes{display:flex;flex-wrap:wrap;margin:0 .5rem}
+#modes button+button{border-left:0}
+#modes button[aria-pressed=true]{background:var(--set-ink);color:var(--set);font-weight:600}
+.vol{display:flex;align-items:center;gap:.5rem;min-height:44px;margin-left:auto;font-size:.9375rem}
+input[type=range]{accent-color:var(--set-signal);height:44px;width:7rem;margin:0}
+.seek{display:flex;align-items:center;gap:.75rem;padding:0 clamp(1rem,2.5vw,1.75rem);font-size:.9375rem;font-variant-numeric:tabular-nums}
+.seek input{flex:1;min-width:0}
+.about{padding:.25rem clamp(1rem,2.5vw,1.75rem) 1.75rem;max-width:62rem}
+.about h2{font:400 2rem/1.1 var(--serif);margin:.4rem 0 .3rem}
+.about .line{font:1.2rem/1.4 var(--serif);margin:0 0 .9rem;max-width:44ch}
+.about dl{margin:0;display:grid;gap:.1rem 1.5rem}
+.about dt{color:var(--set-soft);font-size:.9375rem}
+.about dd{margin:0 0 .7rem;max-width:62ch;font-size:1rem}
+.about .links{margin:.2rem 0 0;display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.about .links a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:48rem){.about dl{grid-template-columns:8.5rem minmax(0,1fr)}}
+
+/* the programme guide */
+.guide{padding:0 1.25rem 3rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:end;margin:.4rem 0 0;padding:0;border:0}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.filter label.seg{position:relative;display:inline-flex}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;border:1px solid var(--soft);margin-left:-1px}
+.seg:first-of-type span{margin-left:0}
+.seg input:checked+span{background:var(--ink);color:var(--paper);font-weight:600}
+.seg input:focus-visible+span{outline:3px solid var(--signal);outline-offset:2px}
+.filter select{min-height:44px;background:var(--paper);border:1px solid var(--soft);border-radius:2px;padding:0 .5rem;max-width:100%}
+#count{margin:.6rem 0 0;color:var(--soft);font-size:.9375rem}
+.dest{margin-top:1.75rem}
+.dest h2{font:400 1.7rem/1.15 var(--serif);margin:0;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
+.dest .intro{margin:.6rem 0 .2rem;color:var(--soft);font-size:.9375rem}
+.dest ul{list-style:none;margin:0;padding:0}
+.st{border-bottom:1px solid var(--rule);padding:.7rem 0 .75rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem .9rem;align-items:center}
+.st.on{border-bottom-color:var(--signal);box-shadow:-1.25rem 0 0 var(--paper),-1.5rem 0 0 var(--signal)}
+.st h3{font:600 1.15rem/1.25 var(--serif);margin:0}
+.st p{margin:.1rem 0 0;font-size:.9375rem;line-height:1.4;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.4rem;max-width:9.5rem}
+.go button{min-height:44px;min-width:44px;padding:0 .8rem;background:transparent;border:1px solid var(--signal);border-radius:2px;font-weight:600;color:var(--signal)}
+.go button:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.go button[aria-pressed=true]{background:var(--signal);color:var(--signal-ink)}
+.go a{display:inline-flex;align-items:center;min-height:44px}
+.end{margin-top:2.25rem;border-top:2px solid var(--ink);padding-top:.8rem;font-size:.9375rem;line-height:1.55;color:var(--soft)}
+.end p{margin:0 0 .8rem;max-width:62ch}
+.end button{min-height:44px;padding:0 .9rem;border:1px solid var(--soft);background:none;color:var(--ink);border-radius:2px}
+.end a{padding:.2em 0}
+
+@media (min-width:64rem){
+  .page{display:grid;grid-template-columns:minmax(0,1fr) 28rem;grid-template-rows:auto 1fr;grid-template-areas:"set mast" "set guide"}
+  .mast{grid-area:mast}.guide{grid-area:guide}.setcol{grid-area:set;background:var(--set)}
+  .set{position:sticky;top:0;max-height:100vh;overflow-y:auto}
+  .screen{max-height:68vh;width:100%}
+}
+@media (min-width:100rem){.page{grid-template-columns:minmax(0,1fr) 34rem}}
+@media (max-width:63.99rem){
+  .live .screen.tv{position:sticky;top:0;z-index:5}
+  .setcol,.set{display:contents}
+  .screen,.controls,.seek,.about{background:var(--set);color:var(--set-ink)}
+  .screen a,.about a{text-decoration-color:var(--set-signal)}
+  .screen{aspect-ratio:auto;min-height:min(56.25vw,26rem)}.screen.tv{aspect-ratio:16/9}
+  .controls{position:sticky;bottom:0;z-index:6;order:0}
+  .page{display:flex;flex-direction:column}
+  .mast{order:0}.screen{order:1}.seek{order:2}.about{order:3}.guide{order:4}.set .controls{order:5;padding:.5rem max(.75rem,env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom)) max(.75rem,env(safe-area-inset-left))}
+  #modes{margin:0}.vol{margin-left:0}
+  .now:has(b:not(:empty)){display:block}
+}
+@media (max-width:40rem){
+  .set .controls button{padding:0 .65rem}#toggle{min-width:5.2rem}.vol{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.setcol,.filter,.go button,.end button,.skip{display:none!important}.page{display:block}.st{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#guide">Skip to the stations</a>
+<div class="page" id="page">
+<header class="mast">
+  <h1>Exiles</h1>
+  <p>Radio and television from stations that are banned, blocked or jammed at home.</p>
+  <a class="more" href="story.html">Who they are, who pays and how to tune in</a>
+</header>
+
+<div class="setcol"><section class="set" id="set" aria-label="Player">
+  <div class="screen" id="screen">
+    <div class="face" id="face">
+      <p class="where" id="where">{{TOTALS}}</p>
+      <p class="big" id="big">Choose a station</p>
+      <p class="state" id="state">Nothing plays until you press a button.</p>
+    </div>
+    <video id="video" playsinline preload="none" hidden></video>
+    <audio id="audio" preload="none"></audio>
+  </div>
+  <div class="controls" id="controls" hidden>
+    <p class="now" aria-hidden="true"><b id="now-name"></b> <span id="now-state"></span></p>
+    <button type="button" id="toggle">Play any</button>
+    <button type="button" id="prev">Previous</button>
+    <button type="button" id="next">Next</button>
+    <div id="modes" role="group" aria-label="Ways to follow this station"></div>
+    <button type="button" id="full" hidden>Full screen</button>
+    <label class="vol">Volume <input type="range" id="vol" min="0" max="1" step="0.05" value="0.8"></label>
+  </div>
+  <div class="seek" id="seek" hidden><span id="at">0:00</span><input type="range" id="pos" min="0" max="1" step="1" value="0" aria-label="Position in the programme"><span id="len">0:00</span></div>
+  <div class="about" id="about" hidden>
+    <h2 id="name"></h2>
+    <p class="line" id="line"></p>
+    <dl><dt>Based</dt><dd id="made"></dd><dt>Language</dt><dd id="lang"></dd><dt>Who pays</dt><dd id="pays"></dd><dt>What was done</dt><dd id="done"></dd></dl>
+    <p class="links"><a id="entry" href="story.html">Full entry and sources</a><a id="own" href="story.html" rel="noopener noreferrer">The station’s own site</a></p>
+  </div>
+</section></div>
+
+<main class="guide" id="guide" tabindex="-1">
+{{FILTER}}
+{{LIST}}
+<div class="end">
+  <p>{{MISSING}}</p>
+  <p>Opening this page contacts only the server that hosts it. Pressing Radio, TV or Programme contacts the station’s server, and may fetch one helper script from jsDelivr. Pressing YouTube loads YouTube’s own player, which can set cookies and track you as YouTube does.</p>
+  <p>The page keeps your last station and your volume on this device.</p>
+  <button type="button" id="forget" hidden>Forget them</button>
+  <p style="margin-top:.8rem">{{CHECKED}} <a href="story.html#method">Method and corrections</a></p>
+</div>
+</main>
+</div>
+<div class="vh" id="announce" aria-live="polite"></div>
+
+<script type="application/json" id="data">{{DATA}}</script>
+<script>
+(() => {
+  "use strict";
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const HLS_URL = "https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js";
+  const HLS_SRI = "sha384-OYXwUsBNRex9vwWB4Qxhv5BJQXmysScivKT6Q/AC3xiCOcczxtUcVMrTZ4DbM7M2";
+  const LIMIT = 15000;
+  const { channels, places } = JSON.parse($("#data").textContent), byId = Object.fromEntries(channels.map(c => [c.id, c]));
+  const store = {
+    get(k) { try { return localStorage.getItem("exiles-" + k); } catch { return null; } },
+    set(k, v) { try { localStorage.setItem("exiles-" + k, v); } catch {} },
+    clear() { try { localStorage.removeItem("exiles-last"); localStorage.removeItem("exiles-volume"); } catch {} },
+  };
+  /* links to the old front page still work */
+  const hash = decodeURIComponent(location.hash.slice(1)), [hashId, hashMode] = hash.split("/");
+  if (hash && !byId[hashId] && hash !== "guide") { location.replace("story.html#" + encodeURIComponent(hash)); return; }
+
+  const page = $("#page"), screen = $("#screen"), face = $("#face"), video = $("#video"), audio = $("#audio");
+  let cur = null, mode = null, state = "idle", run = 0, timer = 0, hls = null, media = null, frame = null, aired = "";
+  $$(".go button").forEach(b => { b.hidden = false; }); $$(".go a").forEach(a => a.remove());
+  $("#controls").hidden = false; $("#forget").hidden = false; $("#filter").hidden = false;
+
+  /* ---- what the page shows ---- */
+  const clock = () => {
+    if (!cur) return;
+    const p = places[cur.to];
+    let t = "";
+    if (p.tz) try { t = `. It is ${new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: p.tz }).format(new Date())} in ${p.city}.`; } catch {}
+    $("#where").textContent = `${cur.name}, ${cur.for}${t}`;
+  };
+  setInterval(clock, 20000);
+  const describe = () => {
+    $("#about").hidden = false;
+    $("#name").textContent = cur.name; $("#line").textContent = cur.line; $("#made").textContent = cur.made;
+    $("#lang").textContent = cur.lang; $("#pays").textContent = cur.pays; $("#done").textContent = cur.done;
+    $("#entry").href = "story.html#" + cur.station; $("#own").hidden = !cur.site; if (cur.site) $("#own").href = cur.site;
+    const big = $("#big"), n = cur.native;
+    big.textContent = n ? n[0] : cur.name; big.lang = n ? n[1] : "en"; big.dir = n && /^(fa|ar|ps)$/.test(n[1]) ? "rtl" : "ltr";
+    const box = $("#modes"); box.textContent = "";
+    cur.modes.forEach(m => {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = m.label; b.dataset.key = m.key;
+      b.addEventListener("click", () => start(cur, m)); box.append(b);
+    });
+    clock();
+  };
+  const show = (s, text) => {
+    state = s;
+    const on = s === "playing" || s === "connecting", tv = mode && mode.kind === "tv";
+    page.className = `page ${on ? "live" : ""} ${s === "playing" ? "playing" : ""}`;
+    screen.classList.toggle("tv", on && !!(tv || frame));
+    video.hidden = !(tv && s === "playing"); face.hidden = (tv && s === "playing") || !!frame;
+    $("#full").hidden = !(tv && s === "playing" && (screen.requestFullscreen || video.webkitEnterFullscreen));
+    $("#state").textContent = $("#now-state").textContent = text; $("#now-name").textContent = cur ? cur.name : "";
+    $("#toggle").textContent = frame ? "Stop" : on ? "Pause" : s === "error" ? "Try again" : cur ? "Play" : "Play any";
+    $(".vol").hidden = !!frame;
+    $("#seek").hidden = !(mode && mode.kind === "programme" && media && isFinite(media.duration) && media.duration);
+    $$("#modes button").forEach(b => b.setAttribute("aria-pressed", String(!!mode && b.dataset.key === mode.key)));
+    $$(".st").forEach(li => {
+      const me = !!cur && li.dataset.id === cur.id; li.classList.toggle("on", me);
+      li.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(me && on && b.dataset.key === mode.key)));
+    });
+    if (cur && s !== "connecting") $("#announce").textContent = s === "playing" ? `Now playing ${cur.name}, ${mode.label}` : `${cur.name}: ${text}`;
+  };
+
+  /* ---- playing ---- */
+  const release = () => {
+    clearTimeout(timer);
+    if (hls) { hls.destroy(); hls = null; }
+    for (const m of [audio, video]) { m.onerror = m.ontimeupdate = m.onwaiting = m.onended = m.ondurationchange = null; m.pause(); if (m.hasAttribute("src")) { m.removeAttribute("src"); m.load(); } }
+    if (frame) { frame.remove(); frame = null; }
+    media = null;
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "none";
+  };
+  const fail = (id, why) => { if (id !== run) return; run++; release(); const more = cur.modes.length > 1; show("error", `${why} ${more ? "Try one of its other buttons" : cur.site ? "Try the station’s own site" : "Try another station"}.`); };
+  const arm = (id, text) => { clearTimeout(timer); timer = setTimeout(() => fail(id, text), LIMIT); };
+  const loadHls = () => window.Hls ? Promise.resolve(window.Hls) : new Promise((ok, no) => {
+    const s = document.createElement("script");
+    s.src = HLS_URL; s.integrity = HLS_SRI; s.crossOrigin = "anonymous"; s.referrerPolicy = "no-referrer";
+    s.onload = () => window.Hls ? ok(window.Hls) : no(); s.onerror = () => { s.remove(); no(); };
+    document.head.append(s);
+  });
+  const viaHls = async (id, url) => {
+    let Hls;
+    try { Hls = await loadHls(); } catch { return fail(id, "The helper script didn’t load."); }
+    if (id !== run) return;
+    if (!Hls.isSupported()) return fail(id, "This browser can’t play this kind of stream.");
+    const tv = mode.kind === "tv", el = media;
+    hls = new Hls(tv ? { capLevelToPlayerSize: true, maxBufferLength: 20 } : { startLevel: 0, maxBufferLength: 20 });
+    hls.on(Hls.Events.MANIFEST_PARSED, () => { if (id !== run) return; if (!tv) hls.autoLevelCapping = 0; el.play().catch(() => {}); });
+    let mended = false;
+    hls.on(Hls.Events.ERROR, (_, d) => {
+      if (!d.fatal || id !== run) return;
+      if (d.type === Hls.ErrorTypes.MEDIA_ERROR && !mended) { mended = true; hls.recoverMediaError(); return; }
+      fail(id, "The stream didn’t answer.");
+    });
+    hls.loadSource(url); hls.attachMedia(el);
+  };
+  /* dated programme files: newest first, stepping back until one exists */
+  const editions = p => {
+    if (p.url) return [{ url: p.url, day: p.day }];
+    const out = [], two = n => String(n).padStart(2, "0"), limit = Date.now() + p.ahead * 36e5;
+    for (let i = -1; i < 7; i++) {
+      const d = new Date(Date.now() - i * 864e5), y = d.getUTCFullYear(), m = two(d.getUTCMonth() + 1), a = two(d.getUTCDate());
+      for (const t of p.times) {
+        if (Date.UTC(y, m - 1, a, +(t.slice(0, 2) || 0), +(t.slice(2) || 0)) > limit) continue;
+        out.push({ url: p.pattern.replaceAll("{YYYY}", y).replaceAll("{MM}", m).replaceAll("{DD}", a).replaceAll("{T}", t), day: `${y}-${m}-${a}` });
+      }
+    }
+    return out;
+  };
+  const longDay = d => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z"));
+  const mmss = s => { s = Math.floor(s || 0); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+
+  const select = (c, m) => {
+    cur = c; mode = m; describe();
+    try { history.replaceState(null, "", `#${c.id}/${m.key}`); } catch {}
+  };
+  const start = (c, m) => {
+    release(); const id = ++run; select(c, m);
+    store.set("last", JSON.stringify([c.id, m.key]));
+    if (m.kind === "youtube") {
+      frame = document.createElement("iframe");
+      frame.title = `${c.name} on YouTube`; frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; frame.allowFullscreen = true;
+      frame.referrerPolicy = "strict-origin-when-cross-origin"; frame.src = m.url; screen.append(frame);
+      return show("playing", "On YouTube, with YouTube’s own controls.");
+    }
+    media = m.kind === "tv" ? video : audio; const el = media;
+    el.volume = +$("#vol").value;
+    const demand = m.kind === "programme", queue = demand ? editions(m) : [{ url: m.url }];
+    let from = null, at = 0;
+    show("connecting", demand ? "Looking for the latest programme" : "Connecting");
+    arm(id, m.kind === "tv" ? "No picture arrived within 15 seconds." : "No sound arrived within 15 seconds.");
+    const load = () => {
+      from = null; aired = queue[at].day || "";
+      if (m.type === "hls" && !el.canPlayType("application/vnd.apple.mpegurl")) return viaHls(id, queue[at].url);
+      el.src = queue[at].url; el.play().catch(() => {});
+    };
+    el.onerror = () => {
+      if (id !== run || hls) return;
+      if (m.type === "hls") return viaHls(id, queue[at].url);
+      if (state !== "playing" && ++at < queue.length) return load();
+      fail(id, demand ? "No programme file answered." : "The stream didn’t answer.");
+    };
+    /* "playing" can fire before anything is heard; wait until the clock has moved */
+    el.ontimeupdate = () => {
+      if (id !== run) return;
+      if (demand) { $("#pos").value = el.currentTime; $("#at").textContent = mmss(el.currentTime); }
+      if (state === "playing" || el.paused || el.readyState < 3) return;
+      if (from === null) { from = el.currentTime; return; }
+      if (el.currentTime - from < .2) return;
+      clearTimeout(timer);
+      show("playing", demand ? `Playing ${m.what} of ${longDay(aired)}` : m.kind === "tv" ? "Live television" : "Playing live");
+      if ("mediaSession" in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({ title: c.name, artist: `${m.label}, ${c.for}`, album: "Exiles" });
+        navigator.mediaSession.playbackState = "playing";
+      }
+    };
+    el.ondurationchange = () => { if (id === run && demand && isFinite(el.duration)) { $("#pos").max = Math.floor(el.duration); $("#len").textContent = mmss(el.duration); $("#seek").hidden = false; } };
+    el.onended = () => { if (id === run && demand) { run++; release(); show("paused", "The programme has ended."); } };
+    el.onwaiting = () => { if (id !== run || state !== "playing") return; from = null; show("connecting", "Waiting for the stream"); arm(id, "The stream stopped and didn’t come back within 15 seconds."); };
+    load();
+  };
+  const halt = () => {
+    if (mode && mode.kind === "programme" && media && state === "playing") { media.pause(); state = "held"; show("held", "Paused"); return; }
+    run++; release(); show("paused", mode && mode.kind === "youtube" ? "Stopped" : "Paused. Play returns you to the live signal.");
+  };
+  const resume = () => {
+    if (state === "held" && media) { const m = media; state = "connecting"; m.play().catch(() => {}); show("playing", `Playing ${mode.what} of ${longDay(aired)}`); return; }
+    if (cur) return start(cur, mode);
+    const live = shown().filter(c => c.modes[0].kind !== "youtube"), pool = live.length ? live : shown();
+    if (pool.length) { const c = pool[Math.floor(Math.random() * pool.length)]; start(c, c.modes[0]); }
+  };
+  const busy = () => state === "playing" || state === "connecting";
+  const toggle = () => busy() ? halt() : resume();
+  const shown = () => $$(".st").filter(li => !li.hidden).map(li => byId[li.dataset.id]);
+  const step = n => {
+    const l = shown(); if (!l.length) return;
+    const i = l.indexOf(cur), c = l[i < 0 ? (n > 0 ? 0 : l.length - 1) : (i + n + l.length) % l.length];
+    const want = new FormData(form).get("kind");
+    const m = c.modes.find(x => x.kind === want) || (mode && c.modes.find(x => x.kind === mode.kind)) || c.modes[0];
+    start(c, m);
+  };
+
+  $("#toggle").addEventListener("click", toggle);
+  $("#next").addEventListener("click", () => step(1)); $("#prev").addEventListener("click", () => step(-1));
+  $("#guide").addEventListener("click", e => {
+    const b = e.target.closest(".go button"); if (!b) return;
+    const c = byId[b.closest(".st").dataset.id], m = c.modes.find(x => x.key === b.dataset.key);
+    if (cur === c && mode === m && busy()) return halt();
+    if (cur === c && mode === m && state === "held") return resume();
+    start(c, m);
+    /* on a phone the screen is above the list; bring a picture into view, leave radio where it is */
+    if ((m.kind === "tv" || m.kind === "youtube") && matchMedia("(max-width:63.99rem)").matches) screen.scrollIntoView({ block: "start" });
+  });
+  $("#full").addEventListener("click", () => {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (screen.requestFullscreen) screen.requestFullscreen().catch(() => {});
+    else video.webkitEnterFullscreen();
+  });
+  $("#vol").addEventListener("input", e => { audio.volume = video.volume = +e.target.value; store.set("volume", e.target.value); });
+  $("#pos").addEventListener("input", e => { if (media && mode.kind === "programme") media.currentTime = +e.target.value; });
+  $("#forget").addEventListener("click", () => { store.clear(); $("#announce").textContent = "Your last station and volume have been erased from this device."; $("#forget").textContent = "Forgotten"; });
+  if ("mediaSession" in navigator) for (const [a, f] of [["play", () => { if (!busy()) resume(); }], ["pause", () => { if (busy()) halt(); }], ["stop", () => { run++; release(); show("paused", "Stopped"); }], ["previoustrack", () => step(-1)], ["nexttrack", () => step(1)]]) try { navigator.mediaSession.setActionHandler(a, f); } catch {}
+
+  /* ---- filter ---- */
+  const form = $("#filter");
+  const apply = () => {
+    const f = new FormData(form), kind = f.get("kind"), to = f.get("to"); let n = 0;
+    $$(".st").forEach(li => {
+      const kinds = byId[li.dataset.id].modes.map(m => m.kind);
+      const ok = (!to || byId[li.dataset.id].to === to) && (!kind || (kind === "both" ? kinds.includes("radio") && kinds.includes("tv") : kinds.includes(kind)));
+      li.hidden = !ok; n += ok;
+    });
+    $$(".dest").forEach(d => { d.hidden = !d.querySelector(".st:not([hidden])"); });
+    $("#count").textContent = n ? `${n} station${n > 1 ? "s" : ""}` : "None. Choose another country or Everything.";
+  };
+  form.addEventListener("change", apply); form.addEventListener("submit", e => e.preventDefault()); apply();
+
+  /* ---- where you left off; nothing plays until asked ---- */
+  const vol = parseFloat(store.get("volume")); if (vol >= 0 && vol <= 1) $("#vol").value = vol;
+  let first = byId[hashId] && [hashId, hashMode], back = false;
+  if (!first) try { const l = JSON.parse(store.get("last")); if (l && byId[l[0]]) { first = l; back = true; } } catch {}
+  if (first) {
+    const c = byId[first[0]]; cur = c; mode = c.modes.find(m => m.key === first[1]) || c.modes[0]; describe();
+    show("idle", back ? "The last station you played. Press Play to go back to it." : "Press Play to start."); $("#announce").textContent = "";
+  }
+})();
+</script>
+</body>
+</html>

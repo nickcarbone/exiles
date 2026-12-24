@@ -1,4 +1,4 @@
-// Probes every playable stream in data/stations.json (kinds "hls" and "audio").
+// Probes every playable stream in data/stations.json (kinds "hls" and "audio") and the programme files in data/channels.json.
 // Adapted from nickcarbone/receiver. A stream only fails after three attempts,
 // because big CDNs occasionally return a one-off error from a single node.
 // Writes stream-report.md and exits 1 if anything is down.
@@ -17,6 +17,20 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const rows = JSON.parse(readFileSync(file, "utf8")).flatMap(s => s.hear
   .filter(h => ["hls", "audio"].includes(h.kind) || (withPages && h.kind === "page" && !h.refuses_robots))
   .map(h => ({ name: s.name, id: s.id, verified: s.verified, kind: h.kind, label: h.label, url: h.url })));
+
+// Programme files have the date in their name. One published in the last five days counts as working.
+if (file === "data/stations.json") {
+  const latest = JSON.parse(readFileSync("data/latest.json", "utf8")), two = n => String(n).padStart(2, "0");
+  for (const c of JSON.parse(readFileSync("data/channels.json", "utf8")).filter(c => c.programme)) {
+    const p = c.programme, urls = [];
+    if (p.latest) { const l = latest[p.latest]; if (Date.now() - Date.parse(l.day) < 6 * 864e5) urls.push(l.url); }
+    else for (let i = 0; i < 6; i++) for (const t of p.times) {
+      const d = new Date(Date.now() - i * 864e5);
+      urls.push(p.url.replaceAll("{YYYY}", d.getUTCFullYear()).replaceAll("{MM}", two(d.getUTCMonth() + 1)).replaceAll("{DD}", two(d.getUTCDate())).replaceAll("{T}", t));
+    }
+    rows.push({ name: c.name || c.id, id: c.id, verified: "", kind: "programme", label: "Programme", url: p.url || `data/latest.json, ${latest[p.latest].day}`, urls });
+  }
+}
 
 async function get(url, limit) {
   const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), TIMEOUT);
@@ -48,8 +62,12 @@ async function playlist(url, depth = 0) {
   return null;
 }
 
-async function probeOnce({ kind, url }) {
+async function probeOnce({ kind, url, urls }) {
   try {
+    if (kind === "programme") {
+      for (const u of urls) { const r = await get(u, 8192); if (r.ok && /^audio\//.test(r.type) && r.bytes >= 2048) return null; }
+      return "no programme file from the last five days";
+    }
     if (kind === "hls") return await playlist(url);
     if (kind === "page") { const r = await get(url, 0); return r.status === 200 ? null : `HTTP ${r.status}`; }
     const r = await get(url, 8192);
@@ -78,7 +96,7 @@ const report = [
   "",
   ...(bad.length ? ["| Station | Kind | Failure | URL | Last verified |", "|---|---|---|---|---|",
     ...bad.map(b => `| ${b.name} (\`${b.id}\`) | ${b.kind} | ${b.err} | ${b.url} | ${b.verified} |`),
-    "", "Re-check the station, edit `data/stations.json`, run `node build.mjs` and commit both files."] : ["Everything answered."]),
+    "", "Re-check the station, edit `data/stations.json` or `data/channels.json`, run `node build.mjs` and commit the data with `index.html` and `story.html`."] : ["Everything answered."]),
 ].join("\n");
 writeFileSync("stream-report.md", report + "\n");
 console.log(report);
