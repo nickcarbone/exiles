@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exiles</title>
+<title>Exiles: the stations and their stories</title>
 <meta name="description" content="Radio and television stations that are banned, blocked or jammed at home and broadcast from abroad: who pays for them, what was done to them, and how to hear them now.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://cdn.jsdelivr.net; connect-src https:; media-src https: blob: data:; worker-src blob:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317212b'/%3E%3Cpath d='M4 22h24M7 22v-4M12 22v-4M17 22v-4M27 22v-4' stroke='%23edf0f2' stroke-width='2'/%3E%3Cpath d='M22 25V6' stroke='%23ff7a5c' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icon.png">
@@ -23,9 +23,9 @@
   --ok:#7fd3a6; --warn:#efbd62; --off:#f3a3a0; --unk:#aeb9c1;
 }}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding:1rem 0 7rem;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding:1rem 0;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.6 var(--serif);padding-bottom:7rem;overflow-wrap:break-word}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.6 var(--serif);padding-bottom:4rem;overflow-wrap:break-word}
 .wrap{max-width:74rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
 a{color:inherit;text-decoration-color:var(--signal);text-decoration-thickness:1px;text-underline-offset:.18em}
 a:hover{text-decoration-thickness:2px}
@@ -99,9 +99,8 @@ nav a{display:inline-flex;align-items:center;min-height:44px}
 .route{font:1rem/1.45 var(--sans);margin:.8rem 0 0}.route span{color:var(--soft)}
 .parent{font:1rem/1.4 var(--sans);margin:.4rem 0 0}
 .listen{display:grid;gap:.5rem;margin-top:1rem;justify-items:start;font-family:var(--sans)}
-.play{font:600 1rem/1.25 var(--sans);min-height:44px;padding:.5rem 1rem;background:var(--signal);color:var(--signal-ink);border:0;border-radius:2px;cursor:pointer;text-align:left}
+.play{display:inline-flex;align-items:center;text-decoration:none;font:600 1rem/1.25 var(--sans);min-height:44px;padding:.5rem 1rem;background:var(--signal);color:var(--signal-ink);border:0;border-radius:2px;cursor:pointer;text-align:left}
 .play:hover{background:var(--ink);color:var(--paper)}
-.play[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .go{min-height:44px;display:inline-flex;align-items:center;font-size:1rem;line-height:1.3}
 .why{font:.9375rem/1.45 var(--sans);color:var(--soft);margin:.6rem 0 0}
 .body{min-width:0;margin-top:1rem}
@@ -141,24 +140,10 @@ tbody th{font-weight:600}
 @media (max-width:40rem){.timeline th{width:7.2rem;font-size:.9375rem}}
 .expired{border:2px solid var(--off);color:var(--off);padding:.6rem .8rem;font-family:var(--sans)}
 
-/* player */
-.bar{position:fixed;inset:auto 0 0;background:var(--ink);color:var(--paper);font:1rem/1.35 var(--sans);z-index:10;padding:.6rem max(1rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))}
-.bar .in{max-width:71rem;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem}
-.bar button{font:600 1rem/1 var(--sans);min-height:44px;min-width:44px;padding:0 .9rem;background:transparent;color:inherit;border:1px solid currentColor;border-radius:2px;cursor:pointer}
-.bar button:hover{background:var(--paper);color:var(--ink)}
-.bar :focus-visible{outline-color:var(--paper)}
-.now{flex:1 1 14rem;min-width:0}.now b{display:block;font-size:1.0625rem}
-.now span{font-size:.9375rem}
-.bar label{display:flex;align-items:center;gap:.5rem;font-size:.9375rem;min-height:44px}
-.bar input[type=range]{width:7rem;accent-color:#ff7a5c;height:44px}
-.bar a{display:inline-flex;align-items:center;min-height:44px}
-.bar.error .now span{font-weight:600}
-@media (max-width:40rem){.now{flex-basis:100%}.bar input[type=range]{width:5rem}.bar .in{gap:.2rem .6rem}.bar button{padding:0 .7rem}body{padding-bottom:11rem}}
-
 @media print{
   :root{--paper:#fff;--ink:#000;--soft:#333;--rule:#999;--hair:#ccc;--signal:#000;--panel:#fff}
   html{font-size:8.6pt}body{padding:0}h1{font-size:64pt}td.hrs{white-space:normal}
-  nav,.filters,.bar,.strip,.play,.skip,.why{display:none!important}
+  nav,.filters,.strip,.play,.skip,.why{display:none!important}
   .card{break-inside:avoid;display:grid;grid-template-columns:4.6cm minmax(0,1fr);gap:0 .8cm;padding:.35cm 0}
   .card[hidden],[data-group][hidden],tr[hidden]{display:grid!important}tr[hidden]{display:table-row!important}[data-group][hidden]{display:block!important}
   .sec.split{display:block}.sec>h2{position:static}.sec{margin-top:1cm}
@@ -174,10 +159,10 @@ tbody th{font-weight:600}
 <header class="mast">
   <h1>Exiles</h1>
   <div class="lead">
-    <p class="stand">When a government bans, blocks or jams a broadcaster, some move abroad and keep sending the signal home. This is a desk of them, with who pays, what was done and how to listen.</p>
+    <p class="stand">When a government bans, blocks or jams a broadcaster, some move abroad and keep sending the signal home. This is a desk of them, with who pays, what was done and how to listen. <a href="index.html">Play them here.</a></p>
     <div>
       <p class="meta"><strong id="verified" data-iso="{{VERIFIED_ISO}}">{{VERIFIED_LINE}}</strong><span id="age"></span></p>
-      <nav aria-label="Sections"><ul><li><a href="#essay">Essay</a></li><li><a href="#desk">The desk</a></li><li><a href="#guide">How to hear them</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#method">Method and corrections</a></li></ul></nav>
+      <nav aria-label="Sections"><ul><li><a href="index.html"><strong>Back to the player</strong></a></li><li><a href="#essay">Essay</a></li><li><a href="#desk">The desk</a></li><li><a href="#guide">How to hear them</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#method">Method and corrections</a></li></ul></nav>
     </div>
   </div>
   {{STRIP}}
@@ -203,28 +188,11 @@ tbody th{font-weight:600}
 </main>
 </div>
 
-<section class="bar" id="bar" aria-label="Player" hidden><div class="in">
-  <div class="now"><b id="p-name"></b><span id="p-state"></span></div>
-  <button type="button" id="p-toggle">Play</button>
-  <button type="button" id="p-stop">Stop</button>
-  <label>Volume <input type="range" id="p-vol" min="0" max="1" step="0.05" value="0.8"></label>
-  <a id="p-page" href="#desk" rel="noopener noreferrer">Open the station’s own player</a>
-  <button type="button" id="p-forget">Forget</button>
-</div></section>
-<div class="vh" id="announce" aria-live="polite"></div>
 
 <script>
 (() => {
   "use strict";
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-  const HLS_URL = "https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js";
-  const HLS_SRI = "sha384-OYXwUsBNRex9vwWB4Qxhv5BJQXmysScivKT6Q/AC3xiCOcczxtUcVMrTZ4DbM7M2";
-  const LIMIT = 15000;
-  const store = {
-    get(k) { try { return localStorage.getItem("exiles-" + k); } catch { return null; } },
-    set(k, v) { try { localStorage.setItem("exiles-" + k, v); } catch {} },
-    clear() { try { localStorage.removeItem("exiles-last"); localStorage.removeItem("exiles-volume"); } catch {} },
-  };
 
   /* age of the last check, and season expiry */
   const v = $("#verified"), days = Math.floor((Date.now() - Date.parse(v.dataset.iso + "T00:00:00Z")) / 864e5);
@@ -278,95 +246,6 @@ tbody th{font-weight:600}
   const tl = () => { const r = tf.elements.tl.value; let n = 0; rows.forEach(x => { x.hidden = !!r && x.dataset.region !== r; n += !x.hidden; }); $("#tl-count").textContent = `${n} dates`; };
   tf.hidden = false; tf.addEventListener("change", tl); tf.addEventListener("submit", e => e.preventDefault()); tl();
 
-  /* player */
-  const bar = $("#bar"), audio = document.createElement("audio");
-  audio.id = "audio"; audio.preload = "none"; document.body.append(audio);
-  let cur = null, run = 0, timer = 0, hls = null, state = "idle";
-  const buttons = $$(".play");
-  buttons.forEach(b => { b.hidden = false; b.setAttribute("aria-pressed", "false"); });
-
-  const show = (s, text) => {
-    state = s; bar.hidden = false;
-    bar.classList.toggle("error", s === "error");
-    $("#p-name").textContent = cur ? `${cur.name}: ${cur.label}` : "";
-    $("#p-state").textContent = text;
-    $("#p-toggle").textContent = s === "playing" || s === "connecting" ? "Pause" : s === "error" ? "Try again" : "Play";
-    $("#p-page").href = cur ? cur.page : "#desk";
-    buttons.forEach(b => b.setAttribute("aria-pressed", String(!!cur && b.dataset.url === cur.url && (s === "playing" || s === "connecting"))));
-    if (s !== "connecting") $("#announce").textContent = cur ? (s === "playing" ? `Now playing ${cur.name}` : `${cur.name}: ${text}`) : text;
-  };
-  const release = () => {
-    clearTimeout(timer);
-    if (hls) { hls.destroy(); hls = null; }
-    audio.pause(); audio.removeAttribute("src"); audio.load();
-  };
-  const fail = (id, why) => { if (id !== run) return; run++; release(); show("error", `${why} Use the station’s own player instead.`); };
-  const loadHls = () => window.Hls ? Promise.resolve(window.Hls) : new Promise((ok, no) => {
-    const s = document.createElement("script");
-    s.src = HLS_URL; s.integrity = HLS_SRI; s.crossOrigin = "anonymous"; s.referrerPolicy = "no-referrer";
-    s.onload = () => window.Hls ? ok(window.Hls) : no(); s.onerror = () => { s.remove(); no(); };
-    document.head.append(s);
-  });
-  const viaHls = async id => {
-    let Hls;
-    try { Hls = await loadHls(); } catch { return fail(id, "The audio helper script didn’t load."); }
-    if (id !== run) return;
-    if (!Hls.isSupported()) return fail(id, "This browser can’t play this kind of stream.");
-    hls = new Hls({ startLevel: 0, maxBufferLength: 20 });
-    hls.on(Hls.Events.MANIFEST_PARSED, () => { if (id !== run) return; hls.autoLevelCapping = 0; audio.play().catch(() => {}); });
-    hls.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) fail(id, "The stream didn’t answer."); });
-    hls.loadSource(cur.url); hls.attachMedia(audio);
-  };
-  const start = b => {
-    release(); const id = ++run;
-    cur = { id: b.id, name: b.name, label: b.label, kind: b.kind, url: b.url, page: b.page };
-    store.set("last", JSON.stringify(cur));
-    show("connecting", "Connecting");
-    timer = setTimeout(() => fail(id, "No sound arrived within 15 seconds."), LIMIT);
-    audio.volume = +$("#p-vol").value;
-    const native = cur.kind === "audio" || audio.canPlayType("application/vnd.apple.mpegurl");
-    audio.onerror = () => { if (id !== run || hls) return; cur.kind === "hls" ? viaHls(id) : fail(id, "The stream didn’t answer."); };
-    /* "playing" can fire before any sound; wait until the clock has actually moved */
-    let from = null;
-    audio.ontimeupdate = () => {
-      if (id !== run || state === "playing" || audio.paused || audio.readyState < 3) return;
-      if (from === null) { from = audio.currentTime; return; }
-      if (audio.currentTime - from < .2) return;
-      clearTimeout(timer); show("playing", "Playing live from the station’s server");
-      if ("mediaSession" in navigator) {
-        navigator.mediaSession.metadata = new MediaMetadata({ title: cur.name, artist: cur.label, album: "Exiles" });
-        navigator.mediaSession.playbackState = "playing";
-      }
-    };
-    audio.onwaiting = () => {
-      if (id !== run || state !== "playing") return;
-      from = null; show("connecting", "Waiting for the stream");
-      clearTimeout(timer); timer = setTimeout(() => fail(id, "The stream stopped and didn’t come back within 15 seconds."), LIMIT);
-    };
-    if (native) { audio.src = cur.url; audio.play().catch(() => {}); } else viaHls(id);
-  };
-  const pause = () => { run++; release(); show("paused", "Paused. Play returns you to the live signal."); };
-  const stop = () => { run++; release(); show("idle", "Stopped"); };
-  buttons.forEach(b => b.addEventListener("click", () => {
-    if (cur && cur.url === b.dataset.url && (state === "playing" || state === "connecting")) return pause();
-    start(b.dataset);
-  }));
-  $("#p-toggle").addEventListener("click", () => state === "playing" || state === "connecting" ? pause() : cur && start(cur));
-  $("#p-stop").addEventListener("click", stop);
-  $("#p-vol").addEventListener("input", e => { audio.volume = +e.target.value; store.set("volume", e.target.value); });
-  $("#p-forget").addEventListener("click", () => {
-    run++; release(); cur = null; store.clear(); $("#p-vol").value = .8; state = "idle"; bar.hidden = true;
-    buttons.forEach(b => b.setAttribute("aria-pressed", "false"));
-    $("#announce").textContent = "Your last station and volume have been erased from this device."; $("#desk").focus();
-  });
-  if ("mediaSession" in navigator) for (const [a, f] of [["play", () => cur && start(cur)], ["pause", pause], ["stop", stop]]) try { navigator.mediaSession.setActionHandler(a, f); } catch {}
-
-  const vol = parseFloat(store.get("volume")); if (vol >= 0 && vol <= 1) $("#p-vol").value = vol;
-  try {
-    const last = JSON.parse(store.get("last"));
-    const b = last && buttons.find(x => x.dataset.url === last.url);
-    if (b) { cur = { ...b.dataset }; show("idle", "The last station you played"); $("#announce").textContent = ""; }
-  } catch {}
 })();
 </script>
 </body>

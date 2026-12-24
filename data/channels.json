@@ -1,0 +1,518 @@
+[
+ {
+  "id": "tv-rain",
+  "station": "tv-rain",
+  "to": "russia",
+  "native": "Дождь",
+  "script": "ru",
+  "line": "Independent news and talk, first from Moscow and now from the Netherlands.",
+  "tv": "Live channel",
+  "youtube": {
+   "channel": "UCdubelOloxR3wzwJG9x8YqQ"
+  }
+ },
+ {
+  "id": "echo",
+  "station": "echo",
+  "to": "russia",
+  "native": "Эхо",
+  "script": "ru",
+  "line": "The talk station Moscow lost in 2022, carried on from Berlin.",
+  "radio": [
+   "Live radio"
+  ],
+  "youtube": {
+   "channel": "UCs8I8inqV5b-_UY0Hm7K0Jg"
+  }
+ },
+ {
+  "id": "radio-svoboda",
+  "station": "radio-svoboda",
+  "to": "russia",
+  "native": "Радио Свобода",
+  "script": "ru",
+  "line": "The Russian service of Radio Free Europe/Radio Liberty.",
+  "radio": [
+   "Live radio"
+  ],
+  "tv": "Live television"
+ },
+ {
+  "id": "current-time",
+  "station": "current-time",
+  "to": "russia",
+  "native": "Настоящее Время",
+  "script": "ru",
+  "line": "Round-the-clock Russian-language news and documentaries.",
+  "tv": "Live channel",
+  "youtube": {
+   "channel": "UCBG57608Hukev3d0d-gvLhQ"
+  }
+ },
+ {
+  "id": "krym-realii",
+  "station": "rfe-rl",
+  "to": "russia",
+  "name": "Krym.Realii",
+  "native": "Крым.Реалии",
+  "script": "ru",
+  "languages": [
+   "Russian",
+   "Ukrainian",
+   "Crimean Tatar"
+  ],
+  "line": "RFE/RL’s project for Crimea.",
+  "youtube": {
+   "channel": "UCTxc3zFdloSLhqPd6mfIMKA"
+  },
+  "act": 2,
+  "page": "https://ru.krymr.com/"
+ },
+ {
+  "id": "belsat",
+  "station": "belsat",
+  "to": "belarus",
+  "native": "Белсат",
+  "script": "be",
+  "line": "Polish public television’s channel for Belarus.",
+  "youtube": {
+   "channel": "UCRokSp8CGOuQO4R0F1RxRGg",
+   "live": true
+  }
+ },
+ {
+  "id": "radio-racyja",
+  "station": "radio-racyja",
+  "to": "belarus",
+  "native": "Радыё Рацыя",
+  "script": "be",
+  "line": "Belarusian-language radio from just over the Polish border.",
+  "radio": [
+   "Live radio"
+  ],
+  "youtube": {
+   "channel": "UCV0Xg8RGiq7DWIbn8WjZloA"
+  }
+ },
+ {
+  "id": "radyjo-svaboda",
+  "station": "rfe-rl",
+  "to": "belarus",
+  "name": "Radyjo Svaboda",
+  "native": "Радыё Свабода",
+  "script": "be",
+  "languages": [
+   "Belarusian"
+  ],
+  "line": "RFE/RL’s Belarusian service.",
+  "youtube": {
+   "channel": "UC5rVi7GRsGLGNK2T2JzwoFA"
+  },
+  "act": 1,
+  "page": "https://www.svaboda.org/"
+ },
+ {
+  "id": "meydan-tv",
+  "station": "meydan-tv",
+  "to": "azerbaijan",
+  "line": "Azerbaijani news made in Germany.",
+  "youtube": {
+   "channel": "UC372QkR3fwJS1exiI1NTUvw"
+  }
+ },
+ {
+  "id": "iran-international",
+  "station": "iran-international",
+  "to": "iran",
+  "native": "ایران اینترنشنال",
+  "script": "fa",
+  "languages": [
+   "Persian"
+  ],
+  "line": "Persian news channel from London, on television and radio.",
+  "radio": [
+   "Live radio"
+  ],
+  "tv": "Live channel",
+  "youtube": {
+   "channel": "UCat6bC0Wrqq9Bcq7EkH_yQw"
+  }
+ },
+ {
+  "id": "radio-farda",
+  "station": "radio-farda",
+  "to": "iran",
+  "native": "رادیو فردا",
+  "script": "fa",
+  "line": "News and music from RFE/RL’s Persian service.",
+  "radio": [
+   "Live radio"
+  ],
+  "tv": "Live television",
+  "youtube": {
+   "channel": "UCqYCssczpdf9f9oNJPQKiIQ"
+  }
+ },
+ {
+  "id": "voa-persian",
+  "station": "voice-of-america",
+  "to": "iran",
+  "name": "VOA Persian",
+  "native": "صدای آمریکا",
+  "script": "fa",
+  "languages": [
+   "Persian"
+  ],
+  "line": "Voice of America’s Persian service.",
+  "radio": [
+   "Persian radio"
+  ],
+  "tv": "Persian television",
+  "youtube": {
+   "channel": "UCttfDeGMwUxPjnlsKagcwKw"
+  },
+  "act": 1
+ },
+ {
+  "id": "bbc-persian",
+  "station": "bbc-persian",
+  "to": "iran",
+  "native": "بی‌بی‌سی فارسی",
+  "script": "fa",
+  "line": "The BBC’s Persian service, on its own YouTube channel.",
+  "youtube": {
+   "channel": "UCHZk9MrT3DGWmVqdsj5y0EA",
+   "live": true
+  }
+ },
+ {
+  "id": "manoto",
+  "station": "manoto",
+  "to": "iran",
+  "native": "من و تو",
+  "script": "fa",
+  "line": "Off the air since May 2026. Its YouTube channel carries on.",
+  "youtube": {
+   "channel": "UCnUdm0u-2FRffBnxQYHuTHA"
+  }
+ },
+ {
+  "id": "afghanistan-international",
+  "station": "afghanistan-international",
+  "to": "afghanistan",
+  "native": "افغانستان اینترنشنال",
+  "script": "fa",
+  "line": "Iran International’s sister channel, on television and radio.",
+  "radio": [
+   "Live radio"
+  ],
+  "tv": "Live channel",
+  "youtube": {
+   "channel": "UCI66K57kW6e9erEkY_n_JRA"
+  }
+ },
+ {
+  "id": "radio-azadi",
+  "station": "radio-azadi",
+  "to": "afghanistan",
+  "native": "رادیو آزادی",
+  "script": "fa",
+  "line": "RFE/RL’s Afghan service, in Dari and Pashto by turns.",
+  "radio": [
+   "Live radio"
+  ]
+ },
+ {
+  "id": "amu-tv",
+  "station": "amu-tv",
+  "to": "afghanistan",
+  "native": "آمو",
+  "script": "fa",
+  "line": "An Afghan newsroom with no single address.",
+  "tv": "Live channel",
+  "youtube": {
+   "channel": "UCSvJ4Tkd-RqFry7stR1Jjmw"
+  }
+ },
+ {
+  "id": "voa-afghanistan",
+  "station": "voice-of-america",
+  "to": "afghanistan",
+  "name": "VOA Afghanistan",
+  "native": "اشنا",
+  "script": "ps",
+  "languages": [
+   "Pashto",
+   "Dari"
+  ],
+  "line": "Voice of America’s television for Afghanistan. It was in Pashto when we checked.",
+  "tv": "Afghan television",
+  "act": 2
+ },
+ {
+  "id": "sterk-tv",
+  "station": "sterk-tv",
+  "to": "turkey",
+  "line": "Kurdish-language television made near Brussels.",
+  "tv": "Live television",
+  "youtube": {
+   "channel": "UCW0Wb5Q1NsHvfr0hV0SoWcQ"
+  }
+ },
+ {
+  "id": "mekameleen",
+  "station": "mekameleen",
+  "to": "egypt",
+  "native": "مكملين",
+  "script": "ar",
+  "line": "Egyptian opposition channel, pushed out of Istanbul in 2022.",
+  "tv": "Live television",
+  "youtube": {
+   "channel": "UCxgZdrPzpCoa1OYy6Q9C_Mg"
+  }
+ },
+ {
+  "id": "al-sharq",
+  "station": "al-sharq",
+  "to": "egypt",
+  "native": "الشرق",
+  "script": "ar",
+  "line": "Egyptian opposition channel. It has announced a suspension, so this feed may stop.",
+  "tv": "Television feed",
+  "youtube": {
+   "channel": "UCShMLUvfU5DNJ-irzh6swmA"
+  }
+ },
+ {
+  "id": "watan-tv",
+  "station": "watan-tv",
+  "to": "egypt",
+  "native": "وطن",
+  "script": "ar",
+  "line": "Egyptian opposition channel that broadcasts religious as well as news programmes.",
+  "tv": "Live television"
+ },
+ {
+  "id": "radio-dabanga",
+  "station": "radio-dabanga",
+  "to": "sudan",
+  "native": "راديو دبنقا",
+  "script": "ar",
+  "line": "News for Darfur and all of Sudan, made in Amsterdam.",
+  "radio": [
+   "Live radio, all day"
+  ],
+  "tv": "Live television",
+  "youtube": {
+   "channel": "UCSZQBxxdURbqd_CXVbNnBYA"
+  },
+  "programme": {
+   "url": "https://www.dabangasudan.org/broadcasts/rd_{YYYY}{MM}{DD}_{T}utc.mp3",
+   "times": [
+    "1700",
+    "0430"
+   ],
+   "ahead": 6,
+   "label": "the shortwave programme"
+  }
+ },
+ {
+  "id": "radio-tamazuj",
+  "station": "radio-tamazuj",
+  "to": "sudan",
+  "native": "راديو تمازج",
+  "script": "ar",
+  "line": "A daily half-hour for South Sudan and the Sudan borderlands.",
+  "programme": {
+   "url": "https://www.radiotamazuj.org/broadcasts/cms-uploads/rt_{YYYY}{MM}{DD}_{T}utc.mp3",
+   "times": [
+    "1600",
+    "0400"
+   ],
+   "ahead": 6,
+   "label": "the shortwave programme"
+  }
+ },
+ {
+  "id": "rpa",
+  "station": "rpa",
+  "to": "burundi",
+  "line": "Daily programmes from a station Burundi shut in 2015.",
+  "youtube": {
+   "channel": "UCfgAoaLSuyISbKO-veP1N3g"
+  }
+ },
+ {
+  "id": "ntd",
+  "station": "ntd",
+  "to": "china",
+  "native": "新唐人电视台",
+  "script": "zh-Hans",
+  "languages": [
+   "Mandarin"
+  ],
+  "line": "The mainland China feed of a channel founded by Falun Gong practitioners.",
+  "tv": "Live television for China",
+  "youtube": {
+   "channel": "UCdbvc-yJ4JQjNGTgFiJIZNA"
+  }
+ },
+ {
+  "id": "voa-mandarin",
+  "station": "voice-of-america",
+  "to": "china",
+  "name": "VOA Mandarin",
+  "native": "美国之音",
+  "script": "zh-Hans",
+  "languages": [
+   "Mandarin"
+  ],
+  "line": "Voice of America’s Chinese service.",
+  "tv": "Mandarin television",
+  "youtube": {
+   "channel": "UCt5zpwa264A0B-gaYtv1IpA"
+  }
+ },
+ {
+  "id": "sound-of-hope",
+  "station": "sound-of-hope",
+  "to": "china",
+  "native": "希望之声",
+  "script": "zh-Hans",
+  "line": "A Falun Gong-linked network. These are its Australian services.",
+  "radio": [
+   "Mandarin, from Australia",
+   "Cantonese, from Australia"
+  ]
+ },
+ {
+  "id": "voice-of-tibet",
+  "station": "voice-of-tibet",
+  "to": "china",
+  "name": "Voice of Tibet",
+  "native": "བོད་ཀྱི་རླུང་འཕྲིན་ཁང་",
+  "script": "bo",
+  "line": "A daily half-hour in Tibetan, from a station started by three Norwegian groups.",
+  "youtube": {
+   "channel": "UCalzYSzoR8dAtDAWUXkIzQg"
+  },
+  "programme": {
+   "url": "https://vot.org/wp-content/uploads/{YYYY}/{MM}/tib_{DD}_{MM}_{YYYY}.mp3",
+   "times": [
+    ""
+   ],
+   "ahead": 6,
+   "label": "the Tibetan programme"
+  }
+ },
+ {
+  "id": "rfa-korean",
+  "station": "radio-free-asia",
+  "to": "korea",
+  "name": "RFA Korean",
+  "native": "자유아시아방송",
+  "script": "ko",
+  "languages": [
+   "Korean"
+  ],
+  "line": "Radio Free Asia’s Korean service.",
+  "radio": [
+   "Korean service, live"
+  ]
+ },
+ {
+  "id": "voa-korean",
+  "station": "voice-of-america",
+  "to": "korea",
+  "name": "VOA Korean",
+  "native": "미국의 소리",
+  "script": "ko",
+  "languages": [
+   "Korean"
+  ],
+  "line": "Voice of America’s Korean service.",
+  "radio": [
+   "Korean radio"
+  ]
+ },
+ {
+  "id": "free-north-korea-radio",
+  "station": "free-north-korea-radio",
+  "to": "korea",
+  "native": "자유북한방송",
+  "script": "ko",
+  "line": "An hour a day, made in Seoul by people who left the North.",
+  "programme": {
+   "latest": "free-north-korea-radio",
+   "label": "the daily programme"
+  }
+ },
+ {
+  "id": "dvb",
+  "station": "dvb",
+  "to": "myanmar",
+  "native": "ဒီဗွီဘီ",
+  "script": "my",
+  "line": "Burmese news channel that has gone into exile twice.",
+  "tv": "Live television",
+  "youtube": {
+   "channel": "UCuaRmKJLYaVMDHrnjhWUcHw"
+  }
+ },
+ {
+  "id": "radio-marti",
+  "station": "radio-marti",
+  "to": "cuba",
+  "languages": [
+   "Spanish"
+  ],
+  "line": "The US government’s radio and television for Cuba.",
+  "radio": [
+   "Radio Martí, live"
+  ],
+  "tv": "TV Martí, live"
+ },
+ {
+  "id": "100-noticias",
+  "station": "100-noticias",
+  "to": "nicaragua",
+  "line": "A Managua news channel, restarted from Costa Rica.",
+  "youtube": {
+   "channel": "UCOsDpCQ9uCIEsejWDWOP-Hg"
+  }
+ },
+ {
+  "id": "al-jazeera",
+  "station": "al-jazeera",
+  "to": "comparison",
+  "native": "الجزيرة",
+  "script": "ar",
+  "languages": [
+   "Arabic"
+  ],
+  "line": "Qatar’s news channel, in Arabic. Banned by Israel.",
+  "radio": [
+   "Al Jazeera Arabic, audio"
+  ],
+  "tv": "Al Jazeera Arabic, television"
+ },
+ {
+  "id": "klubradio",
+  "station": "klubradio",
+  "to": "comparison",
+  "line": "Budapest talk radio. It lost its FM licence and never left.",
+  "youtube": {
+   "channel": "UC6jNYMLmsMRMjRQ5o12nMiw"
+  }
+ },
+ {
+  "id": "ntn24",
+  "station": "ntn24",
+  "to": "comparison",
+  "line": "Colombian news channel, off the air in Venezuela from 2014.",
+  "tv": "Live television",
+  "youtube": {
+   "channel": "UCEJs1fTF3KszRJGxJY14VrA"
+  }
+ }
+]

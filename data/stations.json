@@ -208,6 +208,12 @@
     "hear": [
       {
         "kind": "hls",
+        "label": "Live television",
+        "url": "https://rferl-ingest.akamaized.net/hls/live/2121770/tvmc06/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
         "label": "Live radio",
         "url": "https://rferl-ingest.akamaized.net/hls/live/2121658/axia04abr/playlist.m3u8",
         "via": "station"
@@ -390,6 +396,79 @@
     ]
   },
   {
+    "id": "radio-racyja",
+    "name": "Radio Racyja",
+    "aka": [
+      "Беларускае Радыё Рацыя"
+    ],
+    "group": "desk",
+    "region": "russia",
+    "home": "BY",
+    "based": {
+      "city": "Białystok",
+      "country": "PL"
+    },
+    "languages": [
+      "Belarusian"
+    ],
+    "medium": [
+      "fm",
+      "web"
+    ],
+    "founded": 1999,
+    "funder": "mixed",
+    "funder_note": "Its owner lists two shareholders: the Belarusian Union in Poland, a minority organisation, and a private individual in Warsaw. The Polish government paid 950,000 złoty towards independent Belarusian radio in 2005; we found no current budget.",
+    "profile": "A Belarusian-language station whose FM transmitters in eastern Poland reach over the border to Hrodna and Brest.",
+    "restrictions": [
+      {
+        "instrument": "extremist",
+        "by": "The Belarusian KGB",
+        "date": "2024-01-16",
+        "detail": "Declared the station an “extremist formation”, which exposes people who work with it to prosecution.",
+        "source": "https://baj.media/en/belarusian-radio-racyja-declared-extremist-formation/"
+      },
+      {
+        "instrument": "criminal",
+        "by": "A court in Minsk",
+        "date": "2026-03-04",
+        "detail": "Sentenced one of its presenters, the musician Aleh Khamenka, to three years for “facilitating extremist activity”.",
+        "source": "https://cpj.org/data/people/aleh-khamenka/"
+      },
+      {
+        "instrument": "block",
+        "by": "Belarus’s Information Ministry",
+        "date": "2021-09",
+        "detail": "Blocked the station’s website.",
+        "source": "https://reform.news/en/musician-and-radio-host-aleh-khamenka-sentenced-to-three-years-in-prison"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live audio playing when checked.",
+    "hear": [
+      {
+        "kind": "audio",
+        "label": "Live radio",
+        "url": "https://air.racyja.com/racja128",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "racyja.com",
+        "url": "https://racyja.com/"
+      },
+      {
+        "kind": "youtube",
+        "label": "Radio Racyja on YouTube",
+        "url": "https://www.youtube.com/@Racyja_Belarus"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://racyja.com/en/racja/",
+      "https://spring96.org/en/news/13853"
+    ]
+  },
+  {
     "id": "meydan-tv",
     "name": "Meydan TV",
     "aka": [],
@@ -484,6 +563,20 @@
         "source": "https://about.rferl.org/service/russia-programming/"
       },
       {
+        "instrument": "extremist",
+        "by": "Belarusian authorities",
+        "date": "by 2022-03",
+        "detail": "Its Belarusian service, Radyjo Svaboda, was labelled “extremist”.",
+        "source": "https://cpj.org/2022/03/belarus-authorities-sentence-journalist-aleh-hruzdzilovich-to-prison-label-more-media-extremist/"
+      },
+      {
+        "instrument": "block",
+        "by": "Russian authorities",
+        "date": "2016-05",
+        "detail": "Its Crimean site, Krym.Realii, was blocked on the grounds that it published “extremist” material and aimed at “destabilising” Russia’s territory.",
+        "source": "https://cpj.org/2016/05/russia-censors-crimean-news-website/"
+      },
+      {
         "instrument": "closure",
         "by": "A district court in Kyrgyzstan",
         "date": "2023-04-27",
@@ -518,6 +611,107 @@
       "https://about.rferl.org/about-rfe-rl/rfe-rl-101/",
       "https://about.rferl.org/article/rfe-rl-implements-strategic-reforms/",
       "https://about.rferl.org/article/usagm-rescinds-rfe-rl-grant-termination/"
+    ]
+  },
+  {
+    "id": "voice-of-america",
+    "name": "Voice of America",
+    "aka": [
+      "VOA",
+      "صدای آمریکا",
+      "美国之音",
+      "미국의 소리"
+    ],
+    "group": "desk",
+    "home_label": "Iran, China, Afghanistan and North Korea",
+    "region": "general",
+    "home": "US",
+    "based": {
+      "city": "Washington",
+      "country": "US"
+    },
+    "languages": [
+      "Persian",
+      "Mandarin",
+      "Korean",
+      "Pashto",
+      "Dari",
+      "others"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 1942,
+    "funder": "us-gov",
+    "funder_note": "The US Congress. It is part of the US Agency for Global Media, and so of the government itself, unlike RFE/RL and Radio Free Asia.",
+    "profile": "The US government’s own station. Nearly silent for much of 2025, it kept up a handful of languages, and those are the ones that play here.",
+    "restrictions": [
+      {
+        "instrument": "jam",
+        "by": "Chinese authorities",
+        "date": "by 2008",
+        "detail": "Jammed from inside China, according to Reporters Without Borders.",
+        "source": "https://mt-shortwave.blogspot.com/2008/08/china-continues-to-jam-international.html"
+      },
+      {
+        "instrument": "jam",
+        "by": "Iranian authorities",
+        "date": "2012-10",
+        "detail": "Disrupted its Persian satellite television, according to the US broadcasting board.",
+        "source": "https://www.voanews.com/a/iran-jams-voa-satellite-broadcasts/1521003.html"
+      },
+      {
+        "instrument": "carriage",
+        "by": "The Taliban’s Ministry of Information and Culture",
+        "date": "2022-12-01",
+        "detail": "Removed Voice of America and RFE/RL from FM and AM transmitters across Afghanistan.",
+        "source": "https://cpj.org/2022/12/taliban-bans-radio-broadcasts-of-voa-and-rfe-rl-in-afghanistan/"
+      }
+    ],
+    "status": "partial",
+    "status_note": "Television in Persian, Mandarin and Pashto and radio in Persian and Korean were running when checked. The Burmese, Uzbek and Horn of Africa television feeds showed only a title card, and several radio feeds were silent.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Persian television",
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
+        "label": "Persian radio",
+        "url": "https://voa-ingest.akamaized.net/hls/live/2035238/163_412L/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
+        "label": "Mandarin television",
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
+        "label": "Afghan television",
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033781/tvmc02/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
+        "label": "Korean radio",
+        "url": "https://voa-ingest.akamaized.net/hls/live/2035185/154_223R/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "voanews.com",
+        "url": "https://www.voanews.com/"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.spokesman.com/stories/2026/mar/19/how-kari-lakes-dismantling-of-voice-of-america-unr/",
+      "https://www.yahoo.com/news/articles/voice-america-effort-bring-back-163732794.html"
     ]
   },
   {
@@ -573,6 +767,12 @@
     "status": "onair",
     "status_note": "Live audio playing when checked; shortwave booked round the clock.",
     "hear": [
+      {
+        "kind": "hls",
+        "label": "Live television",
+        "url": "https://rferl-ingest.akamaized.net/hls/live/2121768/tvmc01/playlist.m3u8",
+        "via": "station"
+      },
       {
         "kind": "hls",
         "label": "Live radio",
@@ -736,6 +936,12 @@
     "status_note": "Live channel playing when checked; shortwave relay last logged in December 2026.",
     "hear": [
       {
+        "kind": "audio",
+        "label": "Live radio",
+        "url": "https://stream.radiojar.com/dfnrphnr5f0uv",
+        "via": "station"
+      },
+      {
         "kind": "hls",
         "label": "Live channel",
         "url": "https://live.livetvstream.co.uk/LS-63503-3/index.m3u8",
@@ -798,6 +1004,73 @@
     ]
   },
   {
+    "id": "bbc-persian",
+    "name": "BBC News Persian",
+    "aka": [
+      "بی‌بی‌سی فارسی"
+    ],
+    "group": "desk",
+    "region": "iran",
+    "home": "IR",
+    "based": {
+      "city": "London",
+      "country": "GB"
+    },
+    "languages": [
+      "Persian"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "funder": "state-broadcaster",
+    "funder_note": "British households through the television licence, plus a Foreign Office grant. In 2025–26 the BBC World Service had £221 million from the first and £137 million from the second.",
+    "profile": "The BBC’s service for Iran and its neighbours. Its staff can’t go back to Iran without risking arrest, the BBC told the United Nations.",
+    "restrictions": [
+      {
+        "instrument": "ban",
+        "by": "Government of Iran",
+        "date": "standing",
+        "detail": "The service is banned in Iran, according to the BBC.",
+        "source": "https://www.rferl.org/a/iran-bbc-persian-service-staff-assets-frozen/28678046.html"
+      },
+      {
+        "instrument": "assets",
+        "by": "An Iranian court",
+        "date": "2017-08",
+        "detail": "Issued an order that the BBC said appeared to freeze the assets of 152 people linked to the service.",
+        "source": "https://www.rferl.org/a/iran-bbc-persian-service-staff-assets-frozen/28678046.html"
+      },
+      {
+        "instrument": "jam",
+        "by": "Iranian authorities",
+        "date": "2012-10",
+        "detail": "Its satellite signal was disrupted in the same week as those of Voice of America and Radio Farda, according to the US broadcasting board.",
+        "source": "https://www.voanews.com/a/iran-jams-voa-satellite-broadcasts/1521003.html"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Its YouTube channel had new videos on the day we checked.",
+    "hear": [
+      {
+        "kind": "youtube",
+        "label": "BBC Persian on YouTube",
+        "url": "https://www.youtube.com/user/BBCPersian"
+      },
+      {
+        "kind": "page",
+        "label": "bbc.com/persian",
+        "url": "https://www.bbc.com/persian",
+        "refuses_robots": true
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://publications.parliament.uk/pa/cm5901/cmselect/cmpubacc/1299/report.html",
+      "https://www.timesofisrael.com/bbc-complains-to-un-about-iran-targeting-its-persian-service/"
+    ]
+  },
+  {
     "id": "manoto",
     "name": "Manoto",
     "aka": [
@@ -838,7 +1111,7 @@
       }
     ],
     "status": "offair",
-    "status_note": "Last broadcast 24 May 2026. It had lost its London studio in February after a warning from counter-terrorism police. The YouTube channel remains, with archive material.",
+    "status_note": "Last broadcast 24 May 2026. It had lost its London studio in February after a warning from counter-terrorism police. Its YouTube channel is still adding videos.",
     "hear": [
       {
         "kind": "youtube",
@@ -1064,6 +1337,12 @@
     "status": "onair",
     "status_note": "Live channel playing when checked. A shortwave relay used in 2021 is absent from this winter’s schedules.",
     "hear": [
+      {
+        "kind": "audio",
+        "label": "Live radio",
+        "url": "https://afintl.radiolivestreams.com/afintl_c",
+        "via": "station"
+      },
       {
         "kind": "hls",
         "label": "Live channel",
@@ -1344,6 +1623,18 @@
     "status_note": "Twelve frequencies logged by EiBi’s monitors in December 2026.",
     "hear": [
       {
+        "kind": "audio",
+        "label": "Mandarin, from Australia",
+        "url": "https://ozvoice.out.airtime.pro/ozvoice_a",
+        "via": "station"
+      },
+      {
+        "kind": "audio",
+        "label": "Cantonese, from Australia",
+        "url": "https://sohcan.out.airtime.pro/sohcan_a",
+        "via": "station"
+      },
+      {
         "kind": "page",
         "label": "soundofhope.org",
         "url": "https://www.soundofhope.org/"
@@ -1379,6 +1670,63 @@
     "sources": [
       "https://www.defenseone.com/technology/2019/08/how-dissidents-are-using-shortwave-radio-broadcast-news-china/158950/",
       "http://www.eibispace.de/dx/sked-b26.csv"
+    ]
+  },
+  {
+    "id": "ntd",
+    "name": "NTD Television",
+    "aka": [
+      "新唐人电视台",
+      "New Tang Dynasty Television"
+    ],
+    "group": "desk",
+    "region": "east-asia",
+    "home": "CN",
+    "based": {
+      "city": "New York",
+      "country": "US"
+    },
+    "languages": [
+      "Mandarin",
+      "English"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 2002,
+    "funder": "party-or-movement",
+    "funder_note": "Donors it doesn’t name. It was founded by practitioners of Falun Gong, the spiritual movement banned in China, and SpaceNews reported in 2008 that the movement had been able to finance it.",
+    "profile": "A Chinese-language channel in the same family as Sound of Hope and The Epoch Times. The feed here is its service for mainland China.",
+    "restrictions": [
+      {
+        "instrument": "carriage",
+        "by": "Eutelsat, a satellite operator in Paris",
+        "date": "2008-06-16",
+        "detail": "Stopped carrying it to Asia, citing a technical fault. Reporters Without Borders released a recording in which a company employee tied the decision to complaints from Beijing.",
+        "source": "https://www.satellitetoday.com/uncategorized/2008/07/11/reporters-without-borders-claims-eutelsat-suppressing-ntdtv-broadcasts"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live television playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live television for China",
+        "url": "https://live.ntdtv.com/cnlive900/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "ntdtv.com",
+        "url": "https://www.ntdtv.com/"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://spacenews.com/nonprofit-group-records-conversation-show-how-firms-cater-chinese/",
+      "https://www.today.com/today/amp/wbna42134837",
+      "https://rsf.org/fr/la-cha%C3%AEne-de-t%C3%A9l%C3%A9vision-en-chinois-ntdtv-harcel%C3%A9e-par-p%C3%A9kin"
     ]
   },
   {
@@ -1502,8 +1850,14 @@
       }
     ],
     "status": "onair",
-    "status_note": "Daily bulletins online; the newest was dated 24 December 2026, Myanmar time.",
+    "status_note": "A continuous television stream was running when checked, with new programmes on it.",
     "hear": [
+      {
+        "kind": "hls",
+        "label": "Live television",
+        "url": "https://live-stream.dvb.no/hls/stream.m3u8",
+        "via": "station"
+      },
       {
         "kind": "youtube",
         "label": "DVB TV News on YouTube",
@@ -1572,11 +1926,6 @@
         "refuses_robots": true
       },
       {
-        "kind": "youtube",
-        "label": "Mizzima TV on YouTube",
-        "url": "https://www.youtube.com/@mizzimaTV"
-      },
-      {
         "kind": "shortwave",
         "label": "Listed, not recently logged",
         "detail": "11830 kHz, 12:00–12:45 UTC, from Uzbekistan. EiBi carries the entry without a recent sighting.",
@@ -1634,8 +1983,20 @@
       }
     ],
     "status": "onair",
-    "status_note": "Ninety minutes of shortwave a day, partly restored after the 2025 cuts.",
+    "status_note": "Ninety minutes of shortwave a day, partly restored after the 2025 cuts, with radio and television streams running round the clock online.",
     "hear": [
+      {
+        "kind": "audio",
+        "label": "Live radio, all day",
+        "url": "https://stream.dabangasudan.org/",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
+        "label": "Live television",
+        "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
+        "via": "station"
+      },
       {
         "kind": "page",
         "label": "dabangasudan.org broadcasts",
@@ -1886,6 +2247,66 @@
     ]
   },
   {
+    "id": "rpa",
+    "name": "Radio Publique Africaine",
+    "aka": [
+      "RPA"
+    ],
+    "group": "desk",
+    "region": "africa",
+    "home": "BI",
+    "based": {
+      "note": "Outside Burundi; it doesn’t say where"
+    },
+    "languages": [
+      "Kirundi",
+      "French",
+      "Swahili"
+    ],
+    "medium": [
+      "web"
+    ],
+    "funder": "unknown",
+    "funder_note": "We found no published account of who pays for it now.",
+    "profile": "Once Burundi’s most popular private station. Its director, Bob Rugurika, left in 2015, and it now posts daily programmes online.",
+    "restrictions": [
+      {
+        "instrument": "closure",
+        "by": "Government of Burundi",
+        "date": "2015-04-27",
+        "detail": "Ordered it shut and cut its transmission, accusing it of “incitement” over its coverage of protests.",
+        "source": "https://cpj.org/2015/04/burundian-authorities-crack-down-on-press-ahead-of/"
+      },
+      {
+        "instrument": "licence",
+        "by": "Burundi’s National Council for Communication",
+        "date": "2017-09-28",
+        "detail": "Withdrew its licence for being off the air for more than three months.",
+        "source": "https://rsf.org/en/licences-rescinded-new-threat-media-freedom-burundi"
+      }
+    ],
+    "status": "partial",
+    "status_note": "New programmes on YouTube on the day we checked. Its website answered only some of the time.",
+    "hear": [
+      {
+        "kind": "youtube",
+        "label": "RPA on YouTube",
+        "url": "https://www.youtube.com/channel/UCfgAoaLSuyISbKO-veP1N3g"
+      },
+      {
+        "kind": "page",
+        "label": "rpa.bi",
+        "url": "https://www.rpa.bi/",
+        "refuses_robots": true
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.unamur.be/en/newsroom/bob-rugurika-dhc-interview",
+      "https://rsf.org/en/government-coup-against-news-media"
+    ]
+  },
+  {
     "id": "radio-marti",
     "name": "Radio and TV Martí",
     "aka": [
@@ -2001,6 +2422,304 @@
     ]
   },
   {
+    "id": "100-noticias",
+    "name": "100% Noticias",
+    "aka": [],
+    "group": "desk",
+    "region": "cuba",
+    "home": "NI",
+    "based": {
+      "note": "Costa Rica"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "medium": [
+      "web"
+    ],
+    "founded": 1995,
+    "funder": "mixed",
+    "funder_note": "Grants, advertising, YouTube income and donations, by its own account to a media directory. It doesn’t publish the names of its donors.",
+    "profile": "A cable news channel until police took over its building. Lucía Pineda Ubau, jailed for almost six months, restarted it from Costa Rica in August 2019.",
+    "restrictions": [
+      {
+        "instrument": "closure",
+        "by": "Nicaragua’s National Police",
+        "date": "2018-12-21",
+        "detail": "Raided and shut its Managua studio and arrested its director, Miguel Mora, and news director, Lucía Pineda Ubau. The building was later confiscated.",
+        "source": "https://100noticias.tv/pagina/quienes-somos/"
+      },
+      {
+        "instrument": "criminal",
+        "by": "A court in Managua",
+        "date": "2022-02-04",
+        "detail": "Convicted Miguel Mora of conspiracy. He had been jailed again after announcing a run for president.",
+        "source": "https://latamjournalismreview.org/news/judge-finds-nicaraguan-journalist-miguel-mora-guilty-of-conspiracy/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "New videos on YouTube on the day we checked.",
+    "hear": [
+      {
+        "kind": "youtube",
+        "label": "100% Noticias on YouTube",
+        "url": "https://www.youtube.com/c/100NOTICIASNICARAGUA"
+      },
+      {
+        "kind": "page",
+        "label": "100noticias.tv",
+        "url": "https://100noticias.tv/"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://directory.globalprojectoasis.org/100-noticias/"
+    ]
+  },
+  {
+    "id": "sterk-tv",
+    "name": "Stêrk TV",
+    "aka": [],
+    "group": "desk",
+    "region": "turkey",
+    "home": "TR",
+    "based": {
+      "city": "Denderleeuw",
+      "country": "BE"
+    },
+    "languages": [
+      "Kurdish"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "funder": "unknown",
+    "funder_note": "We found no published account of who pays for it. Turkey’s pro-government press says it is tied to the PKK, the banned Kurdish armed group. The International Federation of Journalists describes it as a news channel.",
+    "profile": "A Kurdish-language channel made near Brussels and watched in Turkey and Syria.",
+    "restrictions": [
+      {
+        "instrument": "other",
+        "by": "Eutelsat, a satellite operator in Paris",
+        "date": "2017-04-14",
+        "detail": "Gave notice that it would remove the channel. The European Federation of Journalists said Turkey’s broadcasting regulator was behind it. We couldn’t establish whether it was carried out.",
+        "source": "https://europeanjournalists.org/blog/2017/05/16/eutelsat-puts-pressure-to-remove-kurdish-news-channel-tv-ronahi-tv-and-sterk-tv/"
+      },
+      {
+        "instrument": "other",
+        "by": "Belgian federal police",
+        "date": "2024-04-23",
+        "detail": "Searched its building overnight and took equipment, on a French request in a terrorist-financing inquiry.",
+        "source": "https://www.ifj.org/media-centre/news/detail/article/belgium-police-raided-two-kurdish-tv-newsrooms-and-seized-journalistic-materials"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live television playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live television",
+        "url": "https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "youtube",
+        "label": "Stêrk TV on YouTube",
+        "url": "https://www.youtube.com/channel/UCW0Wb5Q1NsHvfr0hV0SoWcQ"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.dailysabah.com/politics/eu-affairs/federal-police-raid-pkk-linked-tv-networks-in-belgium"
+    ]
+  },
+  {
+    "id": "mekameleen",
+    "name": "Mekameleen TV",
+    "aka": [
+      "قناة مكملين"
+    ],
+    "group": "desk",
+    "region": "egypt",
+    "home": "EG",
+    "based": {
+      "note": "Istanbul until April 2022; since then spread across Europe, the UK and the US"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 2014,
+    "funder": "unknown",
+    "funder_note": "We found no published account of who pays for it. News reports, and Egypt’s government, place it close to the Muslim Brotherhood; one of its founders told Middle East Eye that it stands for the values of the 2011 revolution.",
+    "profile": "Set up in Istanbul by Egyptians who had left after the 2013 killings at Rabaa. It relaunched “without headquarters” in June 2022 after losing its Turkish base.",
+    "restrictions": [
+      {
+        "instrument": "terrorist",
+        "by": "A Cairo criminal court",
+        "date": "2026-04-07",
+        "detail": "Put the channel on the terrorism lists and ordered its offices closed, at home and abroad, in a mass trial over alleged spying for Turkey.",
+        "source": "https://www.egyptindependent.com/muslim-brotherhood-leader-and-36-others-sentenced-to-lifetime-imprisonment/"
+      },
+      {
+        "instrument": "closure",
+        "by": "Turkish authorities",
+        "date": "2022-04",
+        "detail": "It stopped broadcasting from Istanbul as Turkey and Egypt restored relations. Middle East Eye reported that it had been forced out.",
+        "source": "https://www.middleeasteye.net/news/egypt-mekameleen-opposition-channel-relaunch-after-closing-offices-turkey"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live television playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live television",
+        "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "mekameleen.tv",
+        "url": "https://www.mekameleen.tv/",
+        "refuses_robots": true
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://english.ahram.org.eg/NewsContentP/1/565509/Egypt/Egypt-court-sentences-Mahmoud-Ezzat,--others-to-li.aspx",
+      "https://www.arabnews.com/media/turkey-orders-muslim-brotherhood-tv-channels-to-stop-criticizing-egypt-reports-1828181"
+    ]
+  },
+  {
+    "id": "al-sharq",
+    "name": "Al-Sharq TV",
+    "aka": [
+      "قناة الشرق",
+      "Elsharq"
+    ],
+    "group": "desk",
+    "region": "egypt",
+    "home": "EG",
+    "based": {
+      "city": "Istanbul",
+      "country": "TR"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 2014,
+    "funder": "private",
+    "funder_note": "Ayman Nour, a former presidential candidate, owns it. He says more than 300 Egyptians have paid for it, often month to month, and that it belongs to no state or group. Egypt’s government ties it to the Muslim Brotherhood.",
+    "profile": "An opposition channel run from Istanbul. No relation to Asharq News, the Saudi-owned channel.",
+    "restrictions": [
+      {
+        "instrument": "terrorist",
+        "by": "A Cairo criminal court",
+        "date": "2026-04-07",
+        "detail": "Put the channel on the terrorism lists and ordered its offices closed, at home and abroad, in a mass trial over alleged spying for Turkey.",
+        "source": "https://www.egyptindependent.com/muslim-brotherhood-leader-and-36-others-sentenced-to-lifetime-imprisonment/"
+      },
+      {
+        "instrument": "block",
+        "by": "Egypt’s Administrative Court",
+        "date": "2019-12",
+        "detail": "Upheld the blocking of its website in Egypt.",
+        "source": "https://manassa.news/en/news/34804"
+      },
+      {
+        "instrument": "other",
+        "by": "Turkish authorities",
+        "date": "2021-03",
+        "detail": "Asked Istanbul’s Egyptian opposition channels to soften their coverage, as Turkey mended relations with Cairo.",
+        "source": "https://www.washingtoninstitute.org/policy-analysis/egypt-turkey-rapprochement-constraining-muslim-brotherhood"
+      }
+    ],
+    "status": "partial",
+    "status_note": "Its owner announced on 3 November 2026 that it was suspending broadcasts for lack of money and might return, smaller, in 2027. The feed was still running on 23 December.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Television feed",
+        "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "youtube",
+        "label": "Al-Sharq on YouTube",
+        "url": "https://www.youtube.com/@elsharqtv"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://english.ahram.org.eg/NewsContentP/1/565509/Egypt/Egypt-court-sentences-Mahmoud-Ezzat,--others-to-li.aspx",
+      "https://manassa.news/en/news/34804"
+    ]
+  },
+  {
+    "id": "watan-tv",
+    "name": "Watan TV",
+    "aka": [
+      "قناة وطن"
+    ],
+    "group": "desk",
+    "region": "egypt",
+    "home": "EG",
+    "based": {
+      "city": "Istanbul",
+      "country": "TR"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 2015,
+    "funder": "party-or-movement",
+    "funder_note": "Egyptian businessmen with close ties to the Muslim Brotherhood, according to TRT World, a Turkish state broadcaster, in 2018. We found nothing newer.",
+    "profile": "Started in Istanbul in 2015 by journalists who had left Egypt after 2013. We last found it described as based there in 2021.",
+    "restrictions": [
+      {
+        "instrument": "terrorist",
+        "by": "A Cairo criminal court",
+        "date": "2026-04-07",
+        "detail": "Put the channel on the terrorism lists and ordered its offices closed, at home and abroad, in a mass trial over alleged spying for Turkey.",
+        "source": "https://www.egyptindependent.com/muslim-brotherhood-leader-and-36-others-sentenced-to-lifetime-imprisonment/"
+      },
+      {
+        "instrument": "other",
+        "by": "Turkish authorities",
+        "date": "2021-03",
+        "detail": "Asked Istanbul’s Egyptian opposition channels to soften their coverage, as Turkey mended relations with Cairo.",
+        "source": "https://www.washingtoninstitute.org/policy-analysis/egypt-turkey-rapprochement-constraining-muslim-brotherhood"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live television playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live television",
+        "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8",
+        "via": "station"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.trtworld.com/magazine/istanbul-a-haven-for-egyptian-journalists-in-exile-16358",
+      "https://english.ahram.org.eg/NewsContentP/1/565509/Egypt/Egypt-court-sentences-Mahmoud-Ezzat,--others-to-li.aspx"
+    ]
+  },
+  {
     "id": "klubradio",
     "name": "Klubrádió",
     "aka": [],
@@ -2105,6 +2824,12 @@
     "hear": [
       {
         "kind": "hls",
+        "label": "Al Jazeera Arabic, television",
+        "url": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
         "label": "Al Jazeera Arabic, audio",
         "url": "https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8",
         "via": "station"
@@ -2125,6 +2850,70 @@
       "https://www.middleeasteye.net/news/israel-extends-restrictions-under-law-targeting-foreign-broadcasters",
       "https://cpj.org/2024/04/cpj-urges-netanyahu-government-not-to-shut-down-al-jazeera-in-israel/",
       "https://cpj.org/2026/01/cpj-calls-on-israel-to-lift-ban-on-foreign-journalists-and-stop-targeting-broadcasters/"
+    ]
+  },
+  {
+    "id": "ntn24",
+    "name": "NTN24",
+    "aka": [],
+    "group": "comparison",
+    "why_here": "It is a foreign channel, not an exiled one. It was shut out of Venezuela by the same means.",
+    "region": "comparison",
+    "home": "VE",
+    "based": {
+      "city": "Bogotá",
+      "country": "CO"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "medium": [
+      "tv",
+      "web"
+    ],
+    "funder": "private",
+    "funder_note": "Commercial. It belongs to RCN, one of Colombia’s two big private television groups.",
+    "profile": "A Colombian news channel with heavy coverage of Venezuela, where it was off the air for more than a decade.",
+    "restrictions": [
+      {
+        "instrument": "carriage",
+        "by": "Conatel, Venezuela’s telecoms regulator",
+        "date": "2014-02-12",
+        "detail": "Had it dropped from cable and satellite during its coverage of street protests.",
+        "source": "https://latamjournalismreview.org/articles/colombian-news-channel-taken-off-the-air-after-reporting-on-protests-in-venezuela/"
+      },
+      {
+        "instrument": "block",
+        "by": "Conatel, Venezuela’s telecoms regulator",
+        "date": "2014-02",
+        "detail": "Its website was blocked too. Conatel ordered that lifted on 16 September 2026; access was patchy at first.",
+        "source": "https://www.ntn24.com/noticias-actualidad/regimen-de-venezuela-desbloquea-varias-paginas-de-medios-algunos-operadores-ya-permiten-el-acceso-a-ntn24-com-651008"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live television playing when checked. Its agent in Venezuela expects it back on cable there in 2027.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live television",
+        "url": "https://stream1.bitred.cl/ntn24/index.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "ntn24.com",
+        "url": "https://www.ntn24.com/"
+      },
+      {
+        "kind": "youtube",
+        "label": "NTN24 on YouTube",
+        "url": "https://www.youtube.com/@ntn24"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://eldiario.com/2026/11/29/rcn-ntn24-venezuela/",
+      "https://latamjournalismreview.org/articles/venezuela-blocks-2-colombian-television-networks-in-new-action-against-international-media-organizations/"
     ]
   }
 ]

@@ -1,0 +1,34 @@
+name: Refresh programme links
+
+# One station's programme files can't be found from the date alone.
+# This looks for the newest one each day and rebuilds the page if it changed.
+on:
+  schedule:
+    - cron: "41 15 * * *"   # 00:41 in Seoul
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/refresh-latest.mjs
+      - run: node build.mjs
+      - name: Commit if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Refresh programme links"
+          git push
+          # A push made by a workflow doesn't start a Pages build, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Pages build not requested; is Pages on?"
