@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exiles</title>
+<meta name="description" content="Radio and television stations that are banned, blocked or jammed at home and broadcast from abroad: who pays for them, what was done to them, and how to hear them now.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://cdn.jsdelivr.net; connect-src https:; media-src https: blob: data:; worker-src blob:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317212b'/%3E%3Cpath d='M4 22h24M7 22v-4M12 22v-4M17 22v-4M27 22v-4' stroke='%23edf0f2' stroke-width='2'/%3E%3Cpath d='M22 25V6' stroke='%23ff7a5c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{
+  --paper:#edf0f2; --ink:#17212b; --soft:#4b5965; --rule:#b4bfc7; --hair:#d3dadf; --signal:#bd3019; --signal-ink:#fff; --panel:#e1e6ea;
+  --ok:#17603f; --warn:#7a4c00; --off:#7d2424; --unk:#4b5965;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#1b242c; --ink:#e8ecee; --soft:#aeb9c1; --rule:#4a5863; --hair:#33404a; --signal:#ff8d73; --signal-ink:#1b242c; --panel:#25303a;
+  --ok:#7fd3a6; --warn:#efbd62; --off:#f3a3a0; --unk:#aeb9c1;
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding:1rem 0 7rem;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.6 var(--serif);padding-bottom:7rem;overflow-wrap:break-word}
+.wrap{max-width:74rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+a{color:inherit;text-decoration-color:var(--signal);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-99rem;background:var(--ink);color:var(--paper);padding:.75rem 1rem;z-index:20;font-family:var(--sans)}
+.skip:focus{left:1rem;top:1rem}
+[hidden]{display:none!important}
+
+/* masthead */
+.mast{padding-top:clamp(1.5rem,5vw,3.5rem)}
+h1{font-size:clamp(5rem,23vw,17rem);line-height:.8;letter-spacing:-.045em;font-weight:400;margin:0 0 clamp(1.25rem,3vw,2.25rem) -.05em}
+.stand{font-size:clamp(1.3rem,2.6vw,1.85rem);line-height:1.32;max-width:38ch;margin:0 0 1rem}
+.meta{font:1rem/1.5 var(--sans);color:var(--soft);margin:0 0 1.5rem}
+.meta strong{color:var(--ink);font-weight:600}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 1.5rem;font:1rem/1 var(--sans)}
+nav a{display:inline-flex;align-items:center;min-height:44px}
+.lead{display:grid;gap:0 3rem}
+@media (min-width:60rem){.lead{grid-template-columns:3fr 2fr;align-items:end}}
+
+/* frequency strip */
+.strip{border-top:2px solid var(--ink);margin-top:1.5rem;padding-top:.75rem}
+.strip h2{font:600 1rem/1.4 var(--sans);margin:0 0 .5rem}
+.row{display:grid;grid-template-columns:minmax(0,13rem) 1fr;align-items:center;gap:.75rem;border-bottom:1px solid var(--hair)}
+.row a{font:.9375rem/1.2 var(--sans);text-decoration:none;min-height:28px;display:flex;align-items:center}
+.row a:hover{text-decoration:underline}
+.track{position:relative;height:28px}
+.ruler{border-bottom:1px solid var(--ink)}
+.tick{position:absolute;bottom:0;height:8px;border-left:1px solid var(--ink)}
+.tick b{position:absolute;bottom:9px;left:0;transform:translateX(-50%);font:.8125rem/1 var(--mono);font-variant-numeric:tabular-nums}
+.mark{position:absolute;top:4px;bottom:4px;width:3px;margin-left:-1.5px;background:var(--ink)}
+.live .mark{opacity:.38}
+.live .mark.now{opacity:1;background:var(--signal);top:0;bottom:0;width:5px;margin-left:-2.5px}
+.note{font:.9375rem/1.5 var(--sans);color:var(--soft);max-width:70ch;margin:.75rem 0 0}
+@media (max-width:40rem){.row{grid-template-columns:7.6rem 1fr;gap:.5rem}.row a{font-size:.8125rem;min-height:44px}.track{height:44px}.ruler .track{height:28px}.track .mark{top:12px;bottom:12px}.live .mark.now{top:6px;bottom:6px}.tick:nth-child(even) b{display:none}}
+
+/* sections: heading in the margin, matter beside it */
+.sec{border-top:2px solid var(--ink);margin-top:clamp(3rem,7vw,5.5rem);padding-top:1rem}
+.sec>h2{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.08;font-weight:400;letter-spacing:-.015em;margin:0 0 1.5rem}
+.text{max-width:41rem}
+.text h3{font-size:1.4rem;line-height:1.25;margin:2.4rem 0 .6rem;font-weight:600}
+.text h4{font-size:1.15rem;margin:1.8rem 0 .5rem}
+.text p{margin:0 0 1.1rem}
+.text ul{padding-left:1.2rem}.text li{margin-bottom:.6rem}
+@media (min-width:60rem){
+  .sec.split{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:0 3rem}
+  .sec.split>h2{position:sticky;top:1.5rem;align-self:start}
+}
+.box{border-left:4px solid var(--signal);padding:.25rem 0 .25rem 1.25rem;margin:1.75rem 0}
+.box h4{margin:0 0 .4rem}.box p{margin:0}
+
+/* filters */
+.filters{font:1rem/1.4 var(--sans);display:flex;flex-wrap:wrap;gap:.9rem 1.25rem;align-items:end;background:var(--panel);padding:1rem;margin:0 0 1rem}
+.filters label{display:grid;gap:.25rem;font-size:.9375rem;color:var(--soft);min-width:0}
+.filters select,.filters button{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--soft);min-height:44px;padding:0 .6rem;max-width:100%;border-radius:2px}
+.filters button{cursor:pointer;padding:0 1rem}
+.filters .check{display:flex;align-items:center;gap:.6rem;min-height:44px;color:var(--ink);font-size:1rem}
+.filters input{width:22px;height:22px;accent-color:var(--signal);margin:0}
+.filters p{margin:0;flex-basis:100%;color:var(--ink)}
+.slim{background:none;padding:0}
+@media (max-width:40rem){.filters:not(.slim) label:not(.check){flex:1 1 100%}.filters select{width:100%}}
+
+/* desk */
+.group>h3{font-size:1.55rem;line-height:1.2;font-weight:400;margin:3rem 0 0;padding-bottom:.5rem}
+.group .intro{max-width:41rem;margin:.25rem 0 .75rem}
+.card{border-top:1px solid var(--rule);padding:1.4rem 0 1.6rem;scroll-margin-top:1rem}
+.card:target{border-top:4px solid var(--signal)}
+.card:focus{outline:none}
+.card h4{font-size:1.65rem;line-height:1.12;margin:0;font-weight:600;letter-spacing:-.01em}
+.aka{color:var(--soft);margin:.2rem 0 0;font-size:1rem;line-height:1.4}
+.route{font:1rem/1.45 var(--sans);margin:.8rem 0 0}.route span{color:var(--soft)}
+.parent{font:1rem/1.4 var(--sans);margin:.4rem 0 0}
+.listen{display:grid;gap:.5rem;margin-top:1rem;justify-items:start;font-family:var(--sans)}
+.play{font:600 1rem/1.25 var(--sans);min-height:44px;padding:.5rem 1rem;background:var(--signal);color:var(--signal-ink);border:0;border-radius:2px;cursor:pointer;text-align:left}
+.play:hover{background:var(--ink);color:var(--paper)}
+.play[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.go{min-height:44px;display:inline-flex;align-items:center;font-size:1rem;line-height:1.3}
+.why{font:.9375rem/1.45 var(--sans);color:var(--soft);margin:.6rem 0 0}
+.body{min-width:0;margin-top:1rem}
+.profile{font-size:1.25rem;line-height:1.45;margin:0 0 1rem;max-width:41rem}
+.whyhere{margin:0 0 .6rem;max-width:41rem;font-style:italic}
+dl{margin:0;display:grid;gap:.1rem 1.5rem}
+dt{font:600 1rem/1.6 var(--sans);color:var(--soft)}
+dd{margin:0 0 .8rem;max-width:41rem;font-size:1.0625rem;line-height:1.55}
+dd ul{list-style:none;margin:0;padding:0}dd li+li{margin-top:.55rem}
+.by{color:inherit}
+.num{font-variant-numeric:tabular-nums}
+td.num{font-family:var(--mono);font-size:.92em}
+.foot a.n{display:inline-block;padding:.2em .35em}
+td.hrs{white-space:nowrap}
+.chk{font:.9375rem/1.4 var(--sans);color:var(--soft)}
+.status{font:600 1rem/1.4 var(--sans);margin-right:.35rem;white-space:nowrap}
+.onair{color:var(--ok)}.partial{color:var(--warn)}.offair{color:var(--off)}.unknown{color:var(--unk)}
+.foot{font:.9375rem/1.55 var(--sans);color:var(--soft);margin:.4rem 0 0;max-width:46rem}.foot strong{color:var(--ink)}
+.foot a,.acts a,.timeline td a{padding:.2em 0}
+@media (min-width:48rem){dl{grid-template-columns:9.5rem minmax(0,1fr)}}
+@media (min-width:60rem){.card{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:0 3rem}.body{margin-top:0}}
+
+/* tables */
+.scroll{overflow-x:auto;margin:1.25rem 0 1.75rem}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45}
+caption{text-align:left;font:.9375rem/1.45 var(--sans);color:var(--soft);padding-bottom:.5rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem 1rem .55rem 0;border-bottom:1px solid var(--rule);font-weight:400}
+thead th{font:600 .9375rem/1.3 var(--sans);border-bottom:2px solid var(--ink)}
+tbody th{font-weight:600}
+@media (max-width:40rem){
+  .scroll table,.scroll tbody,.scroll tr,.scroll th,.scroll td,.scroll caption{display:block}
+  .scroll thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .scroll tr{border-bottom:1px solid var(--rule);padding:.6rem 0}.scroll tbody th,.scroll tbody td{border:0;padding:.05rem 0}
+}
+.timeline th{width:11rem;font:600 1rem/1.5 var(--sans);white-space:normal}
+.timeline{max-width:52rem}
+@media (max-width:40rem){.timeline th{width:7.2rem;font-size:.9375rem}}
+.expired{border:2px solid var(--off);color:var(--off);padding:.6rem .8rem;font-family:var(--sans)}
+
+/* player */
+.bar{position:fixed;inset:auto 0 0;background:var(--ink);color:var(--paper);font:1rem/1.35 var(--sans);z-index:10;padding:.6rem max(1rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))}
+.bar .in{max-width:71rem;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem}
+.bar button{font:600 1rem/1 var(--sans);min-height:44px;min-width:44px;padding:0 .9rem;background:transparent;color:inherit;border:1px solid currentColor;border-radius:2px;cursor:pointer}
+.bar button:hover{background:var(--paper);color:var(--ink)}
+.bar :focus-visible{outline-color:var(--paper)}
+.now{flex:1 1 14rem;min-width:0}.now b{display:block;font-size:1.0625rem}
+.now span{font-size:.9375rem}
+.bar label{display:flex;align-items:center;gap:.5rem;font-size:.9375rem;min-height:44px}
+.bar input[type=range]{width:7rem;accent-color:#ff7a5c;height:44px}
+.bar a{display:inline-flex;align-items:center;min-height:44px}
+.bar.error .now span{font-weight:600}
+@media (max-width:40rem){.now{flex-basis:100%}.bar input[type=range]{width:5rem}.bar .in{gap:.2rem .6rem}.bar button{padding:0 .7rem}body{padding-bottom:11rem}}
+
+@media print{
+  :root{--paper:#fff;--ink:#000;--soft:#333;--rule:#999;--hair:#ccc;--signal:#000;--panel:#fff}
+  html{font-size:8.6pt}body{padding:0}h1{font-size:64pt}td.hrs{white-space:normal}
+  nav,.filters,.bar,.strip,.play,.skip,.why{display:none!important}
+  .card{break-inside:avoid;display:grid;grid-template-columns:4.6cm minmax(0,1fr);gap:0 .8cm;padding:.35cm 0}
+  .card[hidden],[data-group][hidden],tr[hidden]{display:grid!important}tr[hidden]{display:table-row!important}[data-group][hidden]{display:block!important}
+  .sec.split{display:block}.sec>h2{position:static}.sec{margin-top:1cm}
+  tr,.box{break-inside:avoid}h2,h3,h4{break-after:avoid}
+  .go::after{content:" (" attr(href) ")";font-size:8pt;overflow-wrap:anywhere}.go{display:inline;min-height:0}
+  .scroll{overflow:visible}a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#desk">Skip to the desk</a>
+<div class="wrap">
+<header class="mast">
+  <h1>Exiles</h1>
+  <div class="lead">
+    <p class="stand">When a government bans, blocks or jams a broadcaster, some move abroad and keep sending the signal home. This is a desk of them, with who pays, what was done and how to listen.</p>
+    <div>
+      <p class="meta"><strong id="verified" data-iso="{{VERIFIED_ISO}}">{{VERIFIED_LINE}}</strong><span id="age"></span></p>
+      <nav aria-label="Sections"><ul><li><a href="#essay">Essay</a></li><li><a href="#desk">The desk</a></li><li><a href="#guide">How to hear them</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#method">Method and corrections</a></li></ul></nav>
+    </div>
+  </div>
+  {{STRIP}}
+</header>
+<main>
+<section class="sec split" id="essay" aria-labelledby="essay-h"><h2 id="essay-h">A signal from somewhere else</h2><div class="text">
+{{ESSAY}}
+</div></section>
+<section class="sec" id="desk" aria-labelledby="desk-h" tabindex="-1"><h2 id="desk-h">The desk</h2>
+{{FILTERS}}
+{{DESK}}
+<p id="none" hidden>No station matches those filters. Clear one to widen the search.</p>
+</section>
+<section class="sec split" id="guide" aria-labelledby="guide-h"><h2 id="guide-h">How to hear them</h2><div class="text">
+{{GUIDE}}
+</div></section>
+<section class="sec split" id="timeline" aria-labelledby="tl-h"><h2 id="tl-h">Timeline</h2><div>
+{{TIMELINE}}
+</div></section>
+<section class="sec split" id="method" aria-labelledby="method-h"><h2 id="method-h">Method and corrections</h2><div class="text">
+{{METHOD}}
+</div></section>
+</main>
+</div>
+
+<section class="bar" id="bar" aria-label="Player" hidden><div class="in">
+  <div class="now"><b id="p-name"></b><span id="p-state"></span></div>
+  <button type="button" id="p-toggle">Play</button>
+  <button type="button" id="p-stop">Stop</button>
+  <label>Volume <input type="range" id="p-vol" min="0" max="1" step="0.05" value="0.8"></label>
+  <a id="p-page" href="#desk" rel="noopener noreferrer">Open the station’s own player</a>
+  <button type="button" id="p-forget">Forget</button>
+</div></section>
+<div class="vh" id="announce" aria-live="polite"></div>
+
+<script>
+(() => {
+  "use strict";
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const HLS_URL = "https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js";
+  const HLS_SRI = "sha384-OYXwUsBNRex9vwWB4Qxhv5BJQXmysScivKT6Q/AC3xiCOcczxtUcVMrTZ4DbM7M2";
+  const LIMIT = 15000;
+  const store = {
+    get(k) { try { return localStorage.getItem("exiles-" + k); } catch { return null; } },
+    set(k, v) { try { localStorage.setItem("exiles-" + k, v); } catch {} },
+    clear() { try { localStorage.removeItem("exiles-last"); localStorage.removeItem("exiles-volume"); } catch {} },
+  };
+
+  /* age of the last check, and season expiry */
+  const v = $("#verified"), days = Math.floor((Date.now() - Date.parse(v.dataset.iso + "T00:00:00Z")) / 864e5);
+  if (days > 1) $("#age").textContent = `, ${days} days ago.` + (days > 120 ? " Some of this is probably out of date." : "");
+  if (new Date().toISOString().slice(0, 10) >= "{{SEASON_ENDS}}") $("#expired").hidden = false;
+
+  /* which shortwave slots are open now */
+  const dial = $("#dial");
+  if (dial) {
+    const tick = () => {
+      const d = new Date(), m = d.getUTCHours() * 60 + d.getUTCMinutes(), day = String(d.getUTCDay());
+      const mins = t => +t.slice(0, 2) * 60 + +t.slice(3);
+      let n = 0;
+      $$(".mark").forEach(e => {
+        const on = (!e.dataset.days || e.dataset.days.includes(day)) && e.dataset.utc.split(", ").some(w => {
+          const p = w.split("–"); if (p.length < 2) return false;
+          const a = mins(p[0]), b = mins(p[1]);
+          return a < b ? m >= a && m < b : m >= a || m < b;
+        });
+        e.classList.toggle("now", on); n += on;
+      });
+      dial.classList.add("live");
+      $("#dial-now").textContent = `At ${d.toISOString().slice(11, 16)} UTC, ${n} of these frequencies are scheduled to be on air. They are the taller red marks. Sound of Hope’s hours vary, so its marks stay grey.`;
+    };
+    tick(); setInterval(tick, 60000);
+  }
+
+  /* filters */
+  const form = $("#filters"), cards = $$(".card");
+  const apply = () => {
+    const f = new FormData(form); let n = 0;
+    cards.forEach(c => {
+      const ok = ["region", "status"].every(k => !f.get(k) || c.dataset[k] === f.get(k))
+        && ["medium", "bands"].every(k => !f.get(k) || c.dataset[k].split(" ").includes(f.get(k)))
+        && (!f.get("play") || c.dataset.play === "1");
+      c.hidden = !ok; n += ok;
+    });
+    $$("[data-group]").forEach(g => { g.hidden = !g.querySelector(".card:not([hidden])"); });
+    $("#none").hidden = n > 0;
+    $("#count").textContent = n === cards.length ? `Showing all ${n} stations.` : `Showing ${n} of ${cards.length} stations.`;
+  };
+  form.hidden = false; form.addEventListener("change", apply);
+  form.addEventListener("reset", () => setTimeout(apply)); form.addEventListener("submit", e => e.preventDefault());
+  apply();
+  /* a link to a card must work even when filters hide it */
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href^="#"]'), t = a && document.getElementById(a.getAttribute("href").slice(1));
+    if (t && t.classList.contains("card") && t.hidden) form.reset(), apply();
+  });
+  const tf = $("#tl-filter"), rows = $$(".timeline tbody tr");
+  const tl = () => { const r = tf.elements.tl.value; let n = 0; rows.forEach(x => { x.hidden = !!r && x.dataset.region !== r; n += !x.hidden; }); $("#tl-count").textContent = `${n} dates`; };
+  tf.hidden = false; tf.addEventListener("change", tl); tf.addEventListener("submit", e => e.preventDefault()); tl();
+
+  /* player */
+  const bar = $("#bar"), audio = document.createElement("audio");
+  audio.id = "audio"; audio.preload = "none"; document.body.append(audio);
+  let cur = null, run = 0, timer = 0, hls = null, state = "idle";
+  const buttons = $$(".play");
+  buttons.forEach(b => { b.hidden = false; b.setAttribute("aria-pressed", "false"); });
+
+  const show = (s, text) => {
+    state = s; bar.hidden = false;
+    bar.classList.toggle("error", s === "error");
+    $("#p-name").textContent = cur ? `${cur.name}: ${cur.label}` : "";
+    $("#p-state").textContent = text;
+    $("#p-toggle").textContent = s === "playing" || s === "connecting" ? "Pause" : s === "error" ? "Try again" : "Play";
+    $("#p-page").href = cur ? cur.page : "#desk";
+    buttons.forEach(b => b.setAttribute("aria-pressed", String(!!cur && b.dataset.url === cur.url && (s === "playing" || s === "connecting"))));
+    if (s !== "connecting") $("#announce").textContent = cur ? (s === "playing" ? `Now playing ${cur.name}` : `${cur.name}: ${text}`) : text;
+  };
+  const release = () => {
+    clearTimeout(timer);
+    if (hls) { hls.destroy(); hls = null; }
+    audio.pause(); audio.removeAttribute("src"); audio.load();
+  };
+  const fail = (id, why) => { if (id !== run) return; run++; release(); show("error", `${why} Use the station’s own player instead.`); };
+  const loadHls = () => window.Hls ? Promise.resolve(window.Hls) : new Promise((ok, no) => {
+    const s = document.createElement("script");
+    s.src = HLS_URL; s.integrity = HLS_SRI; s.crossOrigin = "anonymous"; s.referrerPolicy = "no-referrer";
+    s.onload = () => window.Hls ? ok(window.Hls) : no(); s.onerror = () => { s.remove(); no(); };
+    document.head.append(s);
+  });
+  const viaHls = async id => {
+    let Hls;
+    try { Hls = await loadHls(); } catch { return fail(id, "The audio helper script didn’t load."); }
+    if (id !== run) return;
+    if (!Hls.isSupported()) return fail(id, "This browser can’t play this kind of stream.");
+    hls = new Hls({ startLevel: 0, maxBufferLength: 20 });
+    hls.on(Hls.Events.MANIFEST_PARSED, () => { if (id !== run) return; hls.autoLevelCapping = 0; audio.play().catch(() => {}); });
+    hls.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) fail(id, "The stream didn’t answer."); });
+    hls.loadSource(cur.url); hls.attachMedia(audio);
+  };
+  const start = b => {
+    release(); const id = ++run;
+    cur = { id: b.id, name: b.name, label: b.label, kind: b.kind, url: b.url, page: b.page };
+    store.set("last", JSON.stringify(cur));
+    show("connecting", "Connecting");
+    timer = setTimeout(() => fail(id, "No sound arrived within 15 seconds."), LIMIT);
+    audio.volume = +$("#p-vol").value;
+    const native = cur.kind === "audio" || audio.canPlayType("application/vnd.apple.mpegurl");
+    audio.onerror = () => { if (id !== run || hls) return; cur.kind === "hls" ? viaHls(id) : fail(id, "The stream didn’t answer."); };
+    /* "playing" can fire before any sound; wait until the clock has actually moved */
+    let from = null;
+    audio.ontimeupdate = () => {
+      if (id !== run || state === "playing" || audio.paused || audio.readyState < 3) return;
+      if (from === null) { from = audio.currentTime; return; }
+      if (audio.currentTime - from < .2) return;
+      clearTimeout(timer); show("playing", "Playing live from the station’s server");
+      if ("mediaSession" in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({ title: cur.name, artist: cur.label, album: "Exiles" });
+        navigator.mediaSession.playbackState = "playing";
+      }
+    };
+    audio.onwaiting = () => {
+      if (id !== run || state !== "playing") return;
+      from = null; show("connecting", "Waiting for the stream");
+      clearTimeout(timer); timer = setTimeout(() => fail(id, "The stream stopped and didn’t come back within 15 seconds."), LIMIT);
+    };
+    if (native) { audio.src = cur.url; audio.play().catch(() => {}); } else viaHls(id);
+  };
+  const pause = () => { run++; release(); show("paused", "Paused. Play returns you to the live signal."); };
+  const stop = () => { run++; release(); show("idle", "Stopped"); };
+  buttons.forEach(b => b.addEventListener("click", () => {
+    if (cur && cur.url === b.dataset.url && (state === "playing" || state === "connecting")) return pause();
+    start(b.dataset);
+  }));
+  $("#p-toggle").addEventListener("click", () => state === "playing" || state === "connecting" ? pause() : cur && start(cur));
+  $("#p-stop").addEventListener("click", stop);
+  $("#p-vol").addEventListener("input", e => { audio.volume = +e.target.value; store.set("volume", e.target.value); });
+  $("#p-forget").addEventListener("click", () => {
+    run++; release(); cur = null; store.clear(); $("#p-vol").value = .8; state = "idle"; bar.hidden = true;
+    buttons.forEach(b => b.setAttribute("aria-pressed", "false"));
+    $("#announce").textContent = "Your last station and volume have been erased from this device."; $("#desk").focus();
+  });
+  if ("mediaSession" in navigator) for (const [a, f] of [["play", () => cur && start(cur)], ["pause", pause], ["stop", stop]]) try { navigator.mediaSession.setActionHandler(a, f); } catch {}
+
+  const vol = parseFloat(store.get("volume")); if (vol >= 0 && vol <= 1) $("#p-vol").value = vol;
+  try {
+    const last = JSON.parse(store.get("last"));
+    const b = last && buttons.find(x => x.dataset.url === last.url);
+    if (b) { cur = { ...b.dataset }; show("idle", "The last station you played"); $("#announce").textContent = ""; }
+  } catch {}
+})();
+</script>
+</body>
+</html>

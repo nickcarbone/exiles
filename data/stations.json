@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "tv-rain",
+    "name": "TV Rain",
+    "aka": [
+      "Dozhd",
+      "Дождь"
+    ],
+    "group": "desk",
+    "region": "russia",
+    "home": "RU",
+    "based": {
+      "city": "",
+      "country": "NL",
+      "note": "The Netherlands"
+    },
+    "languages": [
+      "Russian"
+    ],
+    "medium": [
+      "web",
+      "tv"
+    ],
+    "funder": "private",
+    "funder_note": "Viewers and customers: the channel asks for one-off and monthly donations, sells merchandise and carries advertising.",
+    "profile": "A news channel shut out by the authorities of two countries. It left Russia in March 2022, resumed from Latvia that July, and lost its Latvian permit five months later.",
+    "restrictions": [
+      {
+        "instrument": "block",
+        "by": "Russian Prosecutor General’s office",
+        "date": "2022-03-01",
+        "detail": "Ordered the media regulator, Roskomnadzor, to take the channel off air and block its website.",
+        "source": "https://cpj.org/2022/03/russia-blocks-echo-of-moscow-and-dozhd-tv-restricts-social-media-access/"
+      },
+      {
+        "instrument": "licence",
+        "by": "Latvia’s broadcasting regulator, NEPLP",
+        "date": "2022-12-06",
+        "detail": "Cancelled its broadcasting permit, citing a threat to national security and public order. An appeal court annulled that decision on 16 July 2025; the regulator then lodged a further appeal, whose outcome we could not find.",
+        "source": "https://eng.lsm.lv/article/features/media/21.08.2025-latvian-media-watchdog-appeals-against-court-overturning-tv-rain-license-ban.a611177/"
+      },
+      {
+        "instrument": "undesirable",
+        "by": "Russian Prosecutor General’s office",
+        "date": "2023-07-25",
+        "detail": "Outlawed the channel’s Latvian and Dutch companies. Taking part in an “undesirable” organisation can bring up to six years in prison, and donating to it is a crime.",
+        "source": "https://cpj.org/2023/07/russia-bans-exiled-outlet-dozhd-tv-as-undesirable/"
+      },
+      {
+        "instrument": "criminal",
+        "by": "Golovinsky District Court, Moscow",
+        "date": "2026-05-12",
+        "detail": "Sentenced editor-in-chief Tikhon Dzyadko in absentia to eight years for “false information” about the army. News director Ekaterina Kotrikadze received the same term on 16 February 2026.",
+        "source": "https://www.themoscowtimes.com/2026/05/12/tv-rain-editor-in-chief-jailed-8-years-in-absentia-over-war-fakes-a92732"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live channel playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live channel",
+        "url": "https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "tvrain.tv live player",
+        "url": "https://tvrain.tv/live/"
+      },
+      {
+        "kind": "youtube",
+        "label": "TV Rain on YouTube",
+        "url": "https://www.youtube.com/tvrain"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://tvrain.tv/donate",
+      "https://cpj.org/2022/12/latvian-regulator-cancels-broadcasting-permit-for-exiled-russian-broadcaster-dozhd-tv/",
+      "https://cpj.org/2026/02/russias-repression-record/"
+    ]
+  },
+  {
+    "id": "echo",
+    "name": "Echo",
+    "aka": [
+      "Echo of Moscow",
+      "Ekho Moskvy",
+      "Эхо"
+    ],
+    "group": "desk",
+    "region": "russia",
+    "home": "RU",
+    "based": {
+      "city": "Berlin",
+      "country": "DE"
+    },
+    "languages": [
+      "Russian"
+    ],
+    "medium": [
+      "web",
+      "satellite-radio"
+    ],
+    "funder": "private",
+    "funder_note": "Listener donations and merchandise. In Moscow the station belonged to Gazprom Media, the media arm of the energy company Gazprom.",
+    "profile": "A talk station that broadcast in Moscow until 2022 under a state-linked owner. It now runs as an app and web stream from Berlin.",
+    "restrictions": [
+      {
+        "instrument": "block",
+        "by": "Russian Prosecutor General’s office",
+        "date": "2022-03-01",
+        "detail": "Ordered off air and its website blocked, on the same day as TV Rain.",
+        "source": "https://cpj.org/2022/03/russia-blocks-echo-of-moscow-and-dozhd-tv-restricts-social-media-access/"
+      },
+      {
+        "instrument": "closure",
+        "by": "The station’s own board, under Gazprom Media",
+        "date": "2022-03-03",
+        "detail": "Voted to liquidate the radio channel and its website.",
+        "source": "https://cpj.org/2022/03/russias-silencing-of-ekho-moskvy-forces-a-sad-end-on-a-brave-broadcaster/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live stream playing when checked. The old address, echo.msk.ru, now belongs to an unrelated general-interest site.",
+    "hear": [
+      {
+        "kind": "audio",
+        "label": "Live radio",
+        "url": "https://edifchqufozvbegw.global.ssl.fastly.net/audio_echofm/stream",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "echofm.online",
+        "url": "https://echofm.online/"
+      },
+      {
+        "kind": "youtube",
+        "label": "Echo on YouTube",
+        "url": "https://www.youtube.com/@echo_podcasts"
+      },
+      {
+        "kind": "satellite",
+        "label": "Hot Bird, 13° East",
+        "detail": "Listed as a radio channel in the free Svoboda package run by Reporters Without Borders.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://rsf.org/en/svoboda-satellite",
+      "https://echofm.online/"
+    ]
+  },
+  {
+    "id": "radio-svoboda",
+    "name": "Radio Svoboda",
+    "aka": [
+      "Radio Liberty",
+      "Радио Свобода"
+    ],
+    "parent": "RFE/RL",
+    "group": "desk",
+    "region": "russia",
+    "home": "RU",
+    "based": {
+      "city": "Prague",
+      "country": "CZ"
+    },
+    "languages": [
+      "Russian"
+    ],
+    "medium": [
+      "web",
+      "medium-wave"
+    ],
+    "founded": 1953,
+    "funder": "us-gov",
+    "funder_note": "The US Congress, through RFE/RL’s federal grant.",
+    "profile": "The Russian service of Radio Free Europe/Radio Liberty, on air since 1953. Since 1 May 2026 it has been run as one unit with Current Time and RFE/RL’s Tatar-Bashkir and North Caucasus services, though each keeps its name.",
+    "restrictions": [
+      {
+        "instrument": "block",
+        "by": "Roskomnadzor",
+        "date": "2022",
+        "detail": "Blocked RFE/RL’s Russian-language sites in the spring after they refused to remove reporting on the invasion of Ukraine.",
+        "source": "https://www.rferl.org/a/russia-radio-free-europe-declared-undesirable-organization/32827808.html"
+      },
+      {
+        "instrument": "undesirable",
+        "by": "Russian Prosecutor General’s office",
+        "date": "2024-02-02",
+        "detail": "Designated all of RFE/RL “undesirable”; the Justice Ministry published the entry on 20 February.",
+        "source": "https://cpj.org/2024/02/russia-bans-radio-free-europe-radio-liberty-as-undesirable/"
+      },
+      {
+        "instrument": "criminal",
+        "by": "A court in Chita, Siberia",
+        "date": "2024-11",
+        "detail": "Sentenced Svoboda journalist Nika Novak to four years in prison.",
+        "source": "https://about.rferl.org/service/russia-programming/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live audio playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live radio",
+        "url": "https://rferl-ingest.akamaized.net/hls/live/2121658/axia04abr/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "svoboda.org live audio",
+        "url": "https://www.svoboda.org/live/audio/81"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Medium wave",
+        "detail": "1386 kHz, 18:30–21:30 UTC daily, from Lithuania, as listed by EiBi for winter 2026–27.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://about.rferl.org/article/rfe-rl-implements-strategic-reforms/",
+      "https://about.rferl.org/service/russia-programming/",
+      "http://www.eibispace.de/dx/sked-b26.csv"
+    ]
+  },
+  {
+    "id": "current-time",
+    "name": "Current Time",
+    "aka": [
+      "Nastoyashchee Vremya",
+      "Настоящее Время"
+    ],
+    "parent": "RFE/RL",
+    "group": "desk",
+    "region": "russia",
+    "home": "RU",
+    "based": {
+      "city": "Prague",
+      "country": "CZ"
+    },
+    "languages": [
+      "Russian"
+    ],
+    "medium": [
+      "tv",
+      "satellite-tv",
+      "web"
+    ],
+    "funder": "us-gov",
+    "funder_note": "The US Congress, through RFE/RL’s federal grant.",
+    "profile": "A round-the-clock Russian-language television channel run by RFE/RL.",
+    "restrictions": [
+      {
+        "instrument": "block",
+        "by": "Roskomnadzor",
+        "date": "2022",
+        "detail": "Blocked in the spring, with RFE/RL’s other Russian-language sites.",
+        "source": "https://www.rferl.org/a/russia-radio-free-europe-declared-undesirable-organization/32827808.html"
+      },
+      {
+        "instrument": "undesirable",
+        "by": "Russian Prosecutor General’s office",
+        "date": "2024-02-02",
+        "detail": "Covered by the designation of RFE/RL.",
+        "source": "https://cpj.org/2024/02/russia-bans-radio-free-europe-radio-liberty-as-undesirable/"
+      },
+      {
+        "instrument": "block",
+        "by": "Apple, at Roskomnadzor’s request",
+        "date": "2024-10",
+        "detail": "Removed the channel’s app from the Russian App Store.",
+        "source": "https://www.rferl.org/a/apple-removal-russia-current-time-app-undesirable/33163824.html"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live channel playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live channel",
+        "url": "https://rferl-ingest.akamaized.net/hls/live/2121657/tvmc05/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "currenttime.tv live player",
+        "url": "https://www.currenttime.tv/live/video/92"
+      },
+      {
+        "kind": "youtube",
+        "label": "Current Time on YouTube",
+        "url": "https://www.youtube.com/user/currenttimetv"
+      },
+      {
+        "kind": "satellite",
+        "label": "Hot Bird 13G, 13° East",
+        "detail": "10949 MHz, vertical, symbol rate 27500, FEC 2/3, DVB-S2 8PSK. In the free Svoboda package.",
+        "verified": "2026-12-23"
+      },
+      {
+        "kind": "satellite",
+        "label": "ABS-2A, 75° East",
+        "detail": "12160 MHz, vertical, symbol rate 45000, FEC 4/5, DVB-S2 QPSK, channel name CT.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.currenttime.tv/p/6462.html",
+      "https://about.rferl.org/article/rfe-rl-implements-strategic-reforms/"
+    ]
+  },
+  {
+    "id": "belsat",
+    "name": "Belsat",
+    "aka": [
+      "Biełsat",
+      "Белсат"
+    ],
+    "group": "desk",
+    "region": "russia",
+    "home": "BY",
+    "based": {
+      "city": "Warsaw",
+      "country": "PL"
+    },
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "medium": [
+      "satellite-tv",
+      "tv",
+      "web"
+    ],
+    "founded": 2007,
+    "funder": "state-broadcaster",
+    "funder_note": "Poland: the channel belongs to the public broadcaster TVP and was set up with the Polish foreign ministry. It also lists past support from the US State Department, the European Commission and several European governments.",
+    "profile": "The Belarusian-language channel of Polish public television. It puts out about 21 hours of programmes a day, by its own account.",
+    "restrictions": [
+      {
+        "instrument": "accreditation",
+        "by": "Belarusian authorities",
+        "date": "2007–2020",
+        "detail": "Repeatedly refused the channel’s requests for press accreditation and a Minsk bureau, according to Belsat.",
+        "source": "https://en.belsat.eu/79795273/pressure-from-the-belarusian-authorities"
+      },
+      {
+        "instrument": "extremist",
+        "by": "Belarusian authorities",
+        "date": "by 2022-03",
+        "detail": "Labelled “extremist”, along with some 20 other outlets listed by the Belarusian Association of Journalists.",
+        "source": "https://cpj.org/2022/03/belarus-authorities-sentence-journalist-aleh-hruzdzilovich-to-prison-label-more-media-extremist/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Moved fully to a new satellite in August 2026; an Astra dish needs turning.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "belsat.eu live player",
+        "url": "https://belsat.eu/online"
+      },
+      {
+        "kind": "youtube",
+        "label": "Belsat News on YouTube",
+        "url": "https://www.youtube.com/@belsat_news"
+      },
+      {
+        "kind": "satellite",
+        "label": "Hot Bird, 13° East",
+        "detail": "10949 MHz, vertical, symbol rate 27500, FEC 2/3, DVB-S2 8PSK. In the free Svoboda package.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://en.belsat.eu/79795269/about-us",
+      "https://en.belsat.eu/79795274/International_cooperation",
+      "https://en.belsat.eu/79795277/how-to-watch-us",
+      "https://nashaniva.com/en/402106"
+    ]
+  },
+  {
+    "id": "meydan-tv",
+    "name": "Meydan TV",
+    "aka": [],
+    "group": "desk",
+    "region": "russia",
+    "home": "AZ",
+    "based": {
+      "city": "",
+      "country": "DE",
+      "note": "Germany"
+    },
+    "languages": [
+      "Azerbaijani",
+      "English",
+      "Russian"
+    ],
+    "medium": [
+      "web"
+    ],
+    "funder": "donor",
+    "funder_note": "It asks readers for donations and names no institutional funder on its site. Azerbaijani prosecutors allege that it received undeclared money from Western donors.",
+    "profile": "An online video and news outlet covering Azerbaijan from Germany through reporters inside the country, several of whom are now on trial.",
+    "restrictions": [
+      {
+        "instrument": "block",
+        "by": "A court in Baku",
+        "date": "2017",
+        "detail": "Upheld the blocking of its website and four others, ruling that they promoted violence, hatred or extremism.",
+        "source": "https://cpj.org/2018/04/freedom-of-speech-is-guaranteed-aliyev-says-as-aze/"
+      },
+      {
+        "instrument": "criminal",
+        "by": "Azerbaijani prosecutors",
+        "date": "2025-12-12",
+        "detail": "Put 12 people on trial over alleged currency smuggling, money laundering and tax evasion. They face up to 12 years. We found no verdict reported by 23 December 2026.",
+        "source": "https://cpj.org/2025/12/trial-of-12-journalists-begins-in-azerbaijans-case-against-meydan-tv/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Online only. New video published on 23 December 2026.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "meydan.tv",
+        "url": "https://www.meydan.tv/en/"
+      },
+      {
+        "kind": "youtube",
+        "label": "Meydan TV on YouTube",
+        "url": "https://www.youtube.com/c/MeydanTelevision"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.meydan.tv/en/about-us/",
+      "https://cpj.org/2015/09/azerbaijani-authorities-continue-harassment-of-mey/"
+    ]
+  },
+  {
+    "id": "rfe-rl",
+    "name": "Radio Free Europe/Radio Liberty",
+    "aka": [
+      "RFE/RL"
+    ],
+    "group": "desk",
+    "region": "russia",
+    "home": "Several",
+    "home_label": "18 countries, from Bosnia to Tajikistan",
+    "based": {
+      "city": "Prague",
+      "country": "CZ"
+    },
+    "languages": [
+      "24 languages"
+    ],
+    "medium": [
+      "web",
+      "tv",
+      "shortwave",
+      "satellite-tv"
+    ],
+    "founded": 1950,
+    "funder": "us-gov",
+    "funder_note": "The US Congress, through a grant from the US Agency for Global Media: $112.5 million for the 2026 financial year. Until 1971 the money was channelled through the CIA.",
+    "profile": "The parent of four other entries here: Radio Svoboda, Current Time, Radio Farda and Radio Azadi. It broadcasts to countries where it judges the press to be banned or not yet established.",
+    "restrictions": [
+      {
+        "instrument": "undesirable",
+        "by": "Russian Prosecutor General’s office",
+        "date": "2024-02-02",
+        "detail": "Designated “undesirable”. It had closed its Moscow bureau in 2022 after $17 million in fines under the “foreign agent” law.",
+        "source": "https://about.rferl.org/service/russia-programming/"
+      },
+      {
+        "instrument": "closure",
+        "by": "A district court in Kyrgyzstan",
+        "date": "2023-04-27",
+        "detail": "Ordered its Kyrgyz service, Azattyk, to close. An appeal court annulled the order on 12 July 2023 after the service removed a disputed video.",
+        "source": "https://cpj.org/2023/07/cpj-calls-on-kyrgyzstan-authorities-to-allow-rfe-rls-radio-azattyk-to-work-freely-after-shutdown-reversal/"
+      },
+      {
+        "instrument": "closure",
+        "by": "Pakistan’s Interior Ministry",
+        "date": "2018-01-19",
+        "detail": "Shut the Islamabad office of its Pashto service, Radio Mashaal. RFE/RL closed that service itself on 31 March 2026.",
+        "source": "https://cpj.org/2018/01/pakistan-orders-closure-of-us-funded-radio-mashaal/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Broadcasting with fewer services: the Bulgarian, Romanian and North Macedonian desks also closed on 31 March 2026.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "rferl.org",
+        "url": "https://www.rferl.org/"
+      },
+      {
+        "kind": "page",
+        "label": "All language services",
+        "url": "https://about.rferl.org/reaching-audiences/where-we-work/"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://about.rferl.org/our-history/",
+      "https://about.rferl.org/about-rfe-rl/rfe-rl-101/",
+      "https://about.rferl.org/article/rfe-rl-implements-strategic-reforms/",
+      "https://about.rferl.org/article/usagm-rescinds-rfe-rl-grant-termination/"
+    ]
+  },
+  {
+    "id": "radio-farda",
+    "name": "Radio Farda",
+    "aka": [
+      "رادیو فردا"
+    ],
+    "parent": "RFE/RL",
+    "group": "desk",
+    "region": "iran",
+    "home": "IR",
+    "based": {
+      "city": "Prague",
+      "country": "CZ"
+    },
+    "languages": [
+      "Persian"
+    ],
+    "medium": [
+      "shortwave",
+      "medium-wave",
+      "satellite-radio",
+      "web"
+    ],
+    "founded": 2002,
+    "funder": "us-gov",
+    "funder_note": "The US Congress, through RFE/RL’s federal grant.",
+    "profile": "RFE/RL’s Persian service. It went back to shortwave on 10 January 2026, during an internet blackout in Iran, using transmitters hired from commercial firms.",
+    "restrictions": [
+      {
+        "instrument": "terrorist",
+        "by": "Government of Iran",
+        "date": "2022-12-12",
+        "detail": "Placed on a sanctions list for supporting terrorism or inciting violence.",
+        "source": "https://about.rferl.org/article/rfe-rl-sanctioned-by-government-of-iran-denounces-designation-as-supporter-of-international-terrorism/"
+      },
+      {
+        "instrument": "block",
+        "by": "Government of Iran",
+        "date": "2026-01",
+        "detail": "Cut off by the nationwide internet blackout.",
+        "source": "https://about.rferl.org/article/radio-farda-returns-to-shortwave-bypassing-irans-digital-blackout/"
+      },
+      {
+        "instrument": "hostile",
+        "by": "Iran’s Ministry of Intelligence",
+        "date": "2026-07",
+        "detail": "Named in a directive listing dozens of people and outlets as “hostile”.",
+        "source": "https://about.rferl.org/article/journalists-in-trouble-rferls-persian-language-service-designated-as-hostile-by-iranian-government/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live audio playing when checked; shortwave booked round the clock.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live radio",
+        "url": "https://rferl-ingest.akamaized.net/hls/live/2121744/axia15/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "radiofarda.com live player",
+        "url": "https://www.radiofarda.com/live"
+      },
+      {
+        "kind": "youtube",
+        "label": "Radio Farda on YouTube",
+        "url": "https://www.youtube.com/user/TheRadiofarda"
+      },
+      {
+        "kind": "shortwave",
+        "label": "All day on one frequency",
+        "detail": "7460 kHz, 24 hours, from Kuwait.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              7460
+            ],
+            "utc": "00:00–24:00",
+            "site": "Kuwait"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Iranian evening and night",
+        "detail": "5830 kHz, 13:00–05:00 UTC, and 5860 kHz, 12:00–06:00 UTC, both from Kuwait; 6170 kHz, 17:00–03:00 UTC, from the UAE.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              5830
+            ],
+            "utc": "13:00–05:00",
+            "site": "Kuwait"
+          },
+          {
+            "khz": [
+              5860
+            ],
+            "utc": "12:00–06:00",
+            "site": "Kuwait"
+          },
+          {
+            "khz": [
+              6170
+            ],
+            "utc": "17:00–03:00",
+            "site": "UAE"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Iranian daytime",
+        "detail": "12110 kHz, 05:00–14:00 UTC, from Kuwait; 21600 kHz, 03:00–09:00 UTC, and 17875 kHz, 09:00–14:00 UTC, from the Philippines.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              12110
+            ],
+            "utc": "05:00–14:00",
+            "site": "Kuwait"
+          },
+          {
+            "khz": [
+              21600
+            ],
+            "utc": "03:00–09:00",
+            "site": "Philippines"
+          },
+          {
+            "khz": [
+              17875
+            ],
+            "utc": "09:00–14:00",
+            "site": "Philippines"
+          }
+        ]
+      },
+      {
+        "kind": "satellite",
+        "label": "TürkmenÄlem, 52° East",
+        "detail": "10762 MHz, vertical, symbol rate 27500, service ID 29.",
+        "verified": "2026-12-23"
+      },
+      {
+        "kind": "satellite",
+        "label": "Yahsat 1A, 52.5° East",
+        "detail": "11843 MHz, vertical, symbol rate 27500, FEC 2/3.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.radiofarda.com/radio/digitalaudio",
+      "https://about.rferl.org/service/radio-farda/",
+      "http://www.hfcc.org/data/b26/"
+    ]
+  },
+  {
+    "id": "iran-international",
+    "name": "Iran International",
+    "aka": [
+      "ایران اینترنشنال"
+    ],
+    "group": "desk",
+    "region": "iran",
+    "home": "IR",
+    "based": {
+      "city": "London",
+      "country": "GB"
+    },
+    "languages": [
+      "Persian",
+      "English",
+      "Arabic"
+    ],
+    "medium": [
+      "satellite-tv",
+      "shortwave",
+      "web"
+    ],
+    "founded": 2017,
+    "funder": "private",
+    "funder_note": "Its owner, Volant Media UK, is controlled by Adel Abdulkarim Alabdulkarim, a British national, according to Companies House. The Guardian reported in 2018 that the money came through Saudi connections, which the company denied.",
+    "profile": "A rolling news channel whose staff have been the target of plots prosecuted in British courts. On police advice it closed its London studios in February 2023 and broadcast from Washington; it returned to a new London base that September.",
+    "restrictions": [
+      {
+        "instrument": "terrorist",
+        "by": "Government of Iran",
+        "date": "by 2026-01",
+        "detail": "The company behind the channel is designated a terrorist organisation, dpa reported.",
+        "source": "https://www.yahoo.com/news/articles/iran-warns-public-not-listen-114323701.html"
+      },
+      {
+        "instrument": "cooperation-ban",
+        "by": "Iran’s Prosecutor General’s office",
+        "date": "2026-01-14",
+        "detail": "Prohibited any cooperation or exchange of information with the channel.",
+        "source": "https://www.yahoo.com/news/articles/iran-warns-public-not-listen-114323701.html"
+      },
+      {
+        "instrument": "assets",
+        "by": "Iran’s judiciary",
+        "date": "2026-03",
+        "detail": "Ordered the seizure of assets belonging to at least 100 people, 63 of them the channel’s managers and staff. The armed forces’ headquarters also threatened the satellites that carry it.",
+        "source": "https://cpj.org/2026/03/press-freedom-violations-in-the-middle-east-during-the-iran-war/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live channel playing when checked; shortwave relay last logged in December 2026.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live channel",
+        "url": "https://live.livetvstream.co.uk/LS-63503-3/index.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "iranintl.com live player",
+        "url": "https://www.iranintl.com/live"
+      },
+      {
+        "kind": "youtube",
+        "label": "Iran International on YouTube",
+        "url": "https://www.youtube.com/@IRANINTL"
+      },
+      {
+        "kind": "shortwave",
+        "label": "TV sound relay, night",
+        "detail": "5880 and 5890 kHz, 15:00–04:00 UTC, from Bulgaria. Last logged December 2026.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              5880,
+              5890
+            ],
+            "utc": "15:00–04:00",
+            "site": "Bulgaria"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "TV sound relay, day",
+        "detail": "17900 kHz, 04:00–15:00 UTC, from Bulgaria. Last logged December 2026.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              17900
+            ],
+            "utc": "04:00–15:00",
+            "site": "Bulgaria"
+          }
+        ]
+      },
+      {
+        "kind": "satellite",
+        "label": "TürkmenÄlem/MonacoSat, 52° East",
+        "detail": "Position confirmed by the channel’s statement to CPJ in March 2026; we found no current tuning details on its site.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/09918100/persons-with-significant-control",
+      "https://www.al-monitor.com/originals/2023/09/threat-hit-iran-international-tv-resumes-london-broadcasts",
+      "https://cpj.org/2026/11/cpj-welcomes-conviction-of-2-iranians-who-spied-on-journalists-in-the-uk/",
+      "http://www.eibispace.de/dx/sked-b26.csv"
+    ]
+  },
+  {
+    "id": "manoto",
+    "name": "Manoto",
+    "aka": [
+      "من و تو"
+    ],
+    "group": "desk",
+    "region": "iran",
+    "home": "IR",
+    "based": {
+      "city": "London",
+      "country": "GB"
+    },
+    "languages": [
+      "Persian"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 2010,
+    "funder": "private",
+    "funder_note": "Disputed and never fully disclosed. Reuters reported in 2012 that it drew on corporate sponsorship and, according to a think-tank report that named no firms, venture capital.",
+    "profile": "An entertainment and documentary channel that grew into a news outlet. It closed for lack of money in January 2024, came back on a smaller scale, and stopped again this year.",
+    "restrictions": [
+      {
+        "instrument": "other",
+        "by": "Tehran’s police chief",
+        "date": "2011",
+        "detail": "Warned companies that advertising on satellite channels was illegal.",
+        "source": "https://thebostonreport.com/2026/11/25/manoto-tv-persian-channel-london-off-air"
+      },
+      {
+        "instrument": "assets",
+        "by": "Iran’s judiciary",
+        "date": "2026-03",
+        "detail": "Included 25 people linked to the channel in its asset-seizure order.",
+        "source": "https://cpj.org/2026/03/press-freedom-violations-in-the-middle-east-during-the-iran-war/"
+      }
+    ],
+    "status": "offair",
+    "status_note": "Last broadcast 24 May 2026. It had lost its London studio in February after a warning from counter-terrorism police. The YouTube channel remains, with archive material.",
+    "hear": [
+      {
+        "kind": "youtube",
+        "label": "Manoto archive on YouTube",
+        "url": "https://www.youtube.com/@manototv"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://thebostonreport.com/2026/11/25/manoto-tv-persian-channel-london-off-air",
+      "https://www.afintl.com/202401056436"
+    ]
+  },
+  {
+    "id": "radio-zamaneh",
+    "name": "Radio Zamaneh",
+    "aka": [
+      "زمانه"
+    ],
+    "group": "desk",
+    "region": "iran",
+    "home": "IR",
+    "based": {
+      "city": "Amsterdam",
+      "country": "NL"
+    },
+    "languages": [
+      "Persian",
+      "English"
+    ],
+    "medium": [
+      "web",
+      "shortwave"
+    ],
+    "founded": 2005,
+    "funder": "donor",
+    "funder_note": "Begun after a motion in the Dutch parliament, with the Dutch charity Free Press Unlimited. It now appeals to the public for donations; the pages we read name no current institutional funder.",
+    "profile": "A news site that began as a radio station and, during Iran’s internet blackout, became one again for an hour a night.",
+    "restrictions": [
+      {
+        "instrument": "block",
+        "by": "Government of Iran",
+        "date": "2026-01",
+        "detail": "Cut off by the nationwide internet blackout. Zamaneh says it was on shortwave within ten days.",
+        "source": "https://en.radiozamaneh.com/donate/"
+      }
+    ],
+    "status": "partial",
+    "status_note": "Publishing online. The shortwave hour was last logged by EiBi’s monitors in August 2026.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "radiozamaneh.com",
+        "url": "https://www.radiozamaneh.com/"
+      },
+      {
+        "kind": "page",
+        "label": "English edition",
+        "url": "https://en.radiozamaneh.com/"
+      },
+      {
+        "kind": "shortwave",
+        "label": "One hour a night",
+        "detail": "6010 kHz. The station gives 23:30–00:30 Iran time (20:00–21:00 UTC); EiBi lists 19:30–20:30 UTC, from Bulgaria.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              6010
+            ],
+            "utc": "19:30–20:30",
+            "site": "Bulgaria"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://en.radiozamaneh.com/about/",
+      "http://www.eibispace.de/dx/sked-b26.csv"
+    ]
+  },
+  {
+    "id": "radio-azadi",
+    "name": "Radio Azadi",
+    "aka": [
+      "Radio Free Afghanistan",
+      "رادیو آزادی"
+    ],
+    "parent": "RFE/RL",
+    "group": "desk",
+    "region": "afghanistan",
+    "home": "AF",
+    "based": {
+      "city": "Prague",
+      "country": "CZ"
+    },
+    "languages": [
+      "Dari",
+      "Pashto"
+    ],
+    "medium": [
+      "shortwave",
+      "web"
+    ],
+    "founded": 2002,
+    "funder": "us-gov",
+    "funder_note": "The US Congress, through RFE/RL’s federal grant.",
+    "profile": "RFE/RL’s Afghan service, which also broadcast from 1985 to 1993. Its Kabul bureau closed in August 2021. In 2025 it relaunched lessons for girls barred from school.",
+    "restrictions": [
+      {
+        "instrument": "carriage",
+        "by": "The Taliban’s Ministry of Information and Culture",
+        "date": "2022-12-01",
+        "detail": "Removed RFE/RL and Voice of America from FM and AM transmitters across Afghanistan.",
+        "source": "https://cpj.org/2022/12/taliban-bans-radio-broadcasts-of-voa-and-rfe-rl-in-afghanistan/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live audio playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live radio",
+        "url": "https://rferl-ingest.akamaized.net/hls/live/2121752/axia05/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "azadiradio.com live player",
+        "url": "https://da.azadiradio.com/live/audio/61"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Afghan morning",
+        "detail": "15225, 17720 and 21720 kHz, 02:30–05:30 UTC, from Thailand.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              15225,
+              17720,
+              21720
+            ],
+            "utc": "02:30–05:30",
+            "site": "Thailand"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Afghan evening",
+        "detail": "7510 and 9350 kHz, 13:30–16:30 UTC, from Thailand.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              7510,
+              9350
+            ],
+            "utc": "13:30–16:30",
+            "site": "Thailand"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://about.rferl.org/service/afghan-service/",
+      "https://about.rferl.org/article/rfe-rl-expands-broadcasts-to-afghanistan-despite-taliban-ban/",
+      "http://www.hfcc.org/data/b26/"
+    ]
+  },
+  {
+    "id": "afghanistan-international",
+    "name": "Afghanistan International",
+    "aka": [
+      "افغانستان اینترنشنال"
+    ],
+    "group": "desk",
+    "region": "afghanistan",
+    "home": "AF",
+    "based": {
+      "city": "London",
+      "country": "GB"
+    },
+    "languages": [
+      "Dari",
+      "Pashto",
+      "English"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 2021,
+    "funder": "private",
+    "funder_note": "Same owner as Iran International: Volant Media UK, controlled by Adel Abdulkarim Alabdulkarim. The dispute over that company’s backers applies here too.",
+    "profile": "Launched on 15 August 2021, the day the Taliban took Kabul. Its director told CPJ in 2024 that it had no staff or freelancers inside the country.",
+    "restrictions": [
+      {
+        "instrument": "cooperation-ban",
+        "by": "The Taliban’s media complaints commission",
+        "date": "2024-05-08",
+        "detail": "Banned journalists and experts from appearing on it, asked citizens to boycott it, and barred showing it in public places.",
+        "source": "https://cpj.org/2024/05/the-taliban-order-journalists-and-citizens-to-boycott-afghanistan-international-tv-and-radio/"
+      },
+      {
+        "instrument": "jam",
+        "by": "The Taliban",
+        "date": "2024-09-05",
+        "detail": "Began jamming its satellite signal in Kabul. The UN mission in Afghanistan later reported that the Taliban had confirmed doing so.",
+        "source": "https://cpj.org/2024/09/taliban-jams-afghanistan-international-broadcasts-in-kabul/"
+      },
+      {
+        "instrument": "cooperation-ban",
+        "by": "The Taliban’s governor of Helmand",
+        "date": "2026-03-31",
+        "detail": "Publicly asked people to stop watching, the channel reported.",
+        "source": "https://www.afintl.com/202603313416"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live channel playing when checked. A shortwave relay used in 2021 is absent from this winter’s schedules.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live channel",
+        "url": "https://afintl.livetvstream.co.uk/aitv/index.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "afintl.com live player",
+        "url": "https://www.afintl.com/live"
+      },
+      {
+        "kind": "youtube",
+        "label": "Afghanistan International on YouTube",
+        "url": "https://www.youtube.com/@afintltv"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.afintl.com/en/202411268182",
+      "https://find-and-update.company-information.service.gov.uk/company/09918100/persons-with-significant-control"
+    ]
+  },
+  {
+    "id": "amu-tv",
+    "name": "Amu TV",
+    "aka": [
+      "آمو"
+    ],
+    "group": "desk",
+    "region": "afghanistan",
+    "home": "AF",
+    "based": {
+      "city": "",
+      "country": "",
+      "note": "No single base; reporters in eight countries"
+    },
+    "languages": [
+      "Dari",
+      "Pashto",
+      "English"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "funder": "donor",
+    "funder_note": "Supporters’ donations. The channel says no government or political group funds it, and does not list its larger donors on the page we read.",
+    "profile": "An Afghan newsroom with no single address: its reporters file from inside Afghanistan and seven other countries. By its own estimate, two in three Afghans are within reach of its signal.",
+    "restrictions": [],
+    "restriction_note": "We found no published Taliban order naming Amu TV. The UN mission in Afghanistan reported in November 2024 that the Taliban had restricted several exiled outlets, without a list we could check.",
+    "status": "onair",
+    "status_note": "Live channel playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Live channel",
+        "url": "https://jmc-live.ercdn.net/amutv/amutv.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "amu.tv live player",
+        "url": "https://amu.tv/live/"
+      },
+      {
+        "kind": "youtube",
+        "label": "Amu TV on YouTube",
+        "url": "https://www.youtube.com/channel/UCSvJ4Tkd-RqFry7stR1Jjmw"
+      },
+      {
+        "kind": "satellite",
+        "label": "Yahsat",
+        "detail": "Named by the channel as its carrier; we found no tuning details on its site.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://amu.tv/about-us/",
+      "https://www.afintl.com/en/202411268182"
+    ]
+  },
+  {
+    "id": "radio-free-asia",
+    "name": "Radio Free Asia",
+    "aka": [
+      "RFA"
+    ],
+    "group": "desk",
+    "region": "east-asia",
+    "home": "Several",
+    "home_label": "China, North Korea, Myanmar and Southeast Asia",
+    "based": {
+      "city": "Washington",
+      "country": "US"
+    },
+    "languages": [
+      "Mandarin",
+      "Tibetan",
+      "Uyghur",
+      "Korean",
+      "Burmese",
+      "others"
+    ],
+    "medium": [
+      "web",
+      "shortwave",
+      "medium-wave"
+    ],
+    "founded": 1996,
+    "funder": "us-gov",
+    "funder_note": "The US Congress, through the US Agency for Global Media. RFA says it is paying for its present shortwave broadcasts itself.",
+    "profile": "It stopped producing news in October 2025 after its US funding dried up, and restarted a handful of languages early in 2026 on transmitters hired from private firms.",
+    "restrictions": [
+      {
+        "instrument": "jam",
+        "by": "Chinese authorities",
+        "date": "by 2008",
+        "detail": "Jammed its Mandarin, Tibetan and Uyghur broadcasts, according to Reporters Without Borders. China’s embassy in Washington says RFA spreads falsehoods.",
+        "source": "https://mt-shortwave.blogspot.com/2008/08/china-continues-to-jam-international.html"
+      }
+    ],
+    "status": "partial",
+    "status_note": "Mandarin, Tibetan, Uyghur, Korean and Burmese came back early in 2026 in reduced form. Cantonese, closed in July 2025, did not. The live streams for its other languages returned errors when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Korean service, live",
+        "url": "https://c2.radioboss.fm/hls/1226/stream.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "rfa.org",
+        "url": "https://www.rfa.org/english/"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Korean",
+        "detail": "9795 kHz, 15:30–16:30 UTC daily, as listed by EiBi. Transmitter site unknown.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              9795
+            ],
+            "utc": "15:30–16:30",
+            "site": "Unknown"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.rfa.org/english/about/releases/2026/09/29/rfa-builds-on-major-milestone/",
+      "https://hongkongfp.com/2026/02/20/radio-free-asia-resumes-broadcasts-in-mandarin-tibetan-and-uyghur/",
+      "https://www.nbcnews.com/world/asia/radio-free-asia-says-resumes-broadcasts-china-rcna259488",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/02/18/radio-free-asia-says-it-resumes-broadcasts-to-china"
+    ]
+  },
+  {
+    "id": "voice-of-tibet",
+    "name": "Voice of Tibet",
+    "aka": [
+      "བོད་ཀྱི་རླུང་འཕྲིན་ཁང་"
+    ],
+    "group": "desk",
+    "region": "east-asia",
+    "home": "CN",
+    "home_label": "Tibet and China",
+    "based": {
+      "city": "",
+      "country": "NO",
+      "note": "Norway, with its main newsroom in India"
+    },
+    "languages": [
+      "Tibetan",
+      "Mandarin"
+    ],
+    "medium": [
+      "shortwave",
+      "web"
+    ],
+    "founded": 1996,
+    "funder": "donor",
+    "funder_note": "Donations from organisations and individuals, by its own account. The British DX Club’s station guide also lists the US National Endowment for Democracy.",
+    "profile": "Founded by three Norwegian groups. It makes a daily half-hour in Tibetan and fifteen minutes in Mandarin, and hops between frequencies to stay ahead of interference.",
+    "restrictions": [
+      {
+        "instrument": "jam",
+        "by": "Chinese authorities",
+        "date": "by 2008",
+        "detail": "Jammed from inside China, according to Reporters Without Borders. A monitor writing in March 2024 found every frequency affected.",
+        "source": "https://mt-shortwave.blogspot.com/2008/08/china-continues-to-jam-international.html"
+      }
+    ],
+    "status": "onair",
+    "status_note": "A programme dated 23 December 2026 was on its site. Its official address is vot.org.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "vot.org daily programme",
+        "url": "https://vot.org/",
+        "refuses_robots": true
+      },
+      {
+        "kind": "youtube",
+        "label": "Voice of Tibet on YouTube",
+        "url": "https://www.youtube.com/@Voice_of_Tibet"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Two hours a day, moving",
+        "detail": "Between 9864 and 9898 kHz, 13:00–14:00 and 23:00–24:00 UTC, changing every few minutes, from Uzbekistan. Last logged November 2026.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              9864,
+              9898
+            ],
+            "utc": "13:00–14:00, 23:00–24:00",
+            "site": "Uzbekistan"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://vot.org/about-us/",
+      "https://www.bdxc.org.uk/asia.pdf",
+      "https://www.mail-archive.com/hard-core-dx@hard-core-dx.com/msg63861.html",
+      "http://www.eibispace.de/dx/sked-b26.csv"
+    ]
+  },
+  {
+    "id": "sound-of-hope",
+    "name": "Sound of Hope",
+    "aka": [
+      "希望之声"
+    ],
+    "group": "desk",
+    "region": "east-asia",
+    "home": "CN",
+    "based": {
+      "city": "San Francisco",
+      "country": "US"
+    },
+    "languages": [
+      "Mandarin",
+      "Cantonese"
+    ],
+    "medium": [
+      "shortwave",
+      "web"
+    ],
+    "funder": "party-or-movement",
+    "funder_note": "Affiliated with Falun Gong, the spiritual movement banned in China: its founders are practitioners. They said in 2019 that it ran on donations and volunteers, with no US government help.",
+    "profile": "A network of many small transmitters around China, spread across dozens of frequencies so that jamming one leaves others audible.",
+    "restrictions": [
+      {
+        "instrument": "jam",
+        "by": "Chinese authorities",
+        "date": "by 2008",
+        "detail": "Jammed from inside China, according to Reporters Without Borders.",
+        "source": "https://mt-shortwave.blogspot.com/2008/08/china-continues-to-jam-international.html"
+      },
+      {
+        "instrument": "criminal",
+        "by": "A court in Chiang Mai, Thailand",
+        "date": "2019-09-26",
+        "detail": "Gave a Taiwanese businessman a suspended eight-month sentence over an unlicensed transmitter used by the station. He denied running it; supporters said China had pressed for the case.",
+        "source": "https://www.rfa.org/english/news/china/thailand-broadcast-09262019170101.html"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Twelve frequencies logged by EiBi’s monitors in December 2026.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "soundofhope.org",
+        "url": "https://www.soundofhope.org/"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Heard this month",
+        "detail": "6230, 6280, 6370, 6865, 7310, 7645, 9180, 9215, 9280, 9920, 11970 and 15970 kHz, at varying hours, listed as coming from Taiwan.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              6230,
+              6280,
+              6370,
+              6865,
+              7310,
+              7645,
+              9180,
+              9215,
+              9280,
+              9920,
+              11970,
+              15970
+            ],
+            "utc": "Varies",
+            "site": "Taiwan"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.defenseone.com/technology/2019/08/how-dissidents-are-using-shortwave-radio-broadcast-news-china/158950/",
+      "http://www.eibispace.de/dx/sked-b26.csv"
+    ]
+  },
+  {
+    "id": "free-north-korea-radio",
+    "name": "Free North Korea Radio",
+    "aka": [
+      "자유북한방송"
+    ],
+    "group": "desk",
+    "region": "east-asia",
+    "home": "KP",
+    "based": {
+      "city": "Seoul",
+      "country": "KR"
+    },
+    "languages": [
+      "Korean"
+    ],
+    "medium": [
+      "shortwave",
+      "web"
+    ],
+    "founded": 2004,
+    "funder": "unknown",
+    "funder_note": "Current backers not published. Its founder said in an interview for the George W. Bush Presidential Center that the money came from the US State Department.",
+    "profile": "Run by people who left North Korea. Its founder, Kim Seong-min, a former army captain, died in September 2025, and a listener who had heard him while still in the North now leads it.",
+    "restrictions": [
+      {
+        "instrument": "other",
+        "by": "North Korean authorities",
+        "date": "standing",
+        "detail": "The state agency KCNA is the only permitted source for the country’s media, and independent journalism is prohibited, according to Reporters Without Borders.",
+        "source": "https://rsf.org/en/country/north-korea"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Last logged December 2026. South Korea halted its own government broadcasts to the North in 2025 but had not asked civic groups to stop, AP reported.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "fnkradio.com",
+        "url": "https://www.fnkradio.com/"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Korean evening",
+        "detail": "11520 kHz, 13:00–14:00 UTC, from Uzbekistan. Last logged November 2026.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              11520
+            ],
+            "utc": "13:00–14:00",
+            "site": "Uzbekistan"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Before dawn in Korea",
+        "detail": "7610 kHz, 20:00–21:00 UTC, from Uzbekistan. Last logged December 2026.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              7610
+            ],
+            "utc": "20:00–21:00",
+            "site": "Uzbekistan"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://krcgtv.com/news/nation-world/kim-seong-min-defector-whose-radio-broadcasts-relayed-foreign-news-to-north-korea-dies",
+      "https://www.bushcenter.org/freedom-collection/kim-seong-min-free-north-korea-radio",
+      "http://www.eibispace.de/dx/sked-b26.csv"
+    ]
+  },
+  {
+    "id": "dvb",
+    "name": "Democratic Voice of Burma",
+    "aka": [
+      "DVB"
+    ],
+    "group": "desk",
+    "region": "east-asia",
+    "home": "MM",
+    "based": {
+      "city": "",
+      "country": "",
+      "note": "In exile; began in Norway"
+    },
+    "languages": [
+      "Burmese",
+      "English"
+    ],
+    "medium": [
+      "web"
+    ],
+    "founded": 1992,
+    "funder": "donor",
+    "funder_note": "Its own page names no donors. The Myanmar Review, a critic of foreign media funding, reported in October 2026 that US aid money reached it through the charity Internews until the 2025 cuts.",
+    "profile": "It started on shortwave from Norway, moved home in 2012 as Myanmar opened up, won a licence in 2018 and lost it in 2021.",
+    "restrictions": [
+      {
+        "instrument": "closure",
+        "by": "Myanmar’s military",
+        "date": "2021-02-01",
+        "detail": "Cut off its television channel on the day of the coup, according to DVB.",
+        "source": "https://burmese.dvb.no/about-us"
+      },
+      {
+        "instrument": "licence",
+        "by": "Myanmar’s military government",
+        "date": "2021-03-08",
+        "detail": "Revoked its licence with those of Mizzima, Myanmar Now, 7Day News and Khit Thit Media.",
+        "source": "https://cpj.org/2021/03/myanmar-military-raids-newsrooms-revokes-5-media-outlets-licenses/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Daily bulletins online; the newest was dated 24 December 2026, Myanmar time.",
+    "hear": [
+      {
+        "kind": "youtube",
+        "label": "DVB TV News on YouTube",
+        "url": "https://www.youtube.com/c/DVBTVNews"
+      },
+      {
+        "kind": "page",
+        "label": "burmese.dvb.no",
+        "url": "https://burmese.dvb.no/"
+      },
+      {
+        "kind": "page",
+        "label": "English edition",
+        "url": "https://english.dvb.no/"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://burmese.dvb.no/about-us",
+      "https://themyanmarreview.substack.com/p/who-pays-for-myanmars-news"
+    ]
+  },
+  {
+    "id": "mizzima",
+    "name": "Mizzima",
+    "aka": [
+      "မဇ္ဈိမ"
+    ],
+    "group": "desk",
+    "region": "east-asia",
+    "home": "MM",
+    "based": {
+      "city": "",
+      "country": "",
+      "note": "India, Thailand and the Czech Republic"
+    },
+    "languages": [
+      "Burmese",
+      "English"
+    ],
+    "medium": [
+      "satellite-tv",
+      "shortwave",
+      "web"
+    ],
+    "founded": 1998,
+    "funder": "donor",
+    "funder_note": "International donors. It lost funding backed by the US aid agency USAID in 2025, according to the Václav Havel Library in Prague, which hosted its staff.",
+    "profile": "Founded by Burmese journalists in India, and back in exile since the coup of 2021.",
+    "restrictions": [
+      {
+        "instrument": "licence",
+        "by": "Myanmar’s military government",
+        "date": "2021-03-08",
+        "detail": "Revoked its licence and, the next day, raided its Yangon head office.",
+        "source": "https://cpj.org/2021/03/myanmar-military-raids-newsrooms-revokes-5-media-outlets-licenses/"
+      }
+    ],
+    "status": "unknown",
+    "status_note": "Described in late 2025 as still on satellite television and shortwave. We could not confirm a broadcast on 23 December 2026: its site refused our automated visit.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "eng.mizzima.com",
+        "url": "https://eng.mizzima.com/",
+        "refuses_robots": true
+      },
+      {
+        "kind": "youtube",
+        "label": "Mizzima TV on YouTube",
+        "url": "https://www.youtube.com/@mizzimaTV"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Listed, not recently logged",
+        "detail": "11830 kHz, 12:00–12:45 UTC, from Uzbekistan. EiBi carries the entry without a recent sighting.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              11830
+            ],
+            "utc": "12:00–12:45",
+            "site": "Uzbekistan"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.vaclavhavel.cz/en/index/calendar/2674/how-to-run-media-from-exile-and-remain-relevant-in-your-country",
+      "https://english.dvb.no/how-independent-burmese-media-is-keeping-its-citizens-and-the-world-informed/"
+    ]
+  },
+  {
+    "id": "radio-dabanga",
+    "name": "Radio Dabanga",
+    "aka": [
+      "راديو دبنقا"
+    ],
+    "group": "desk",
+    "region": "africa",
+    "home": "SD",
+    "based": {
+      "city": "Amsterdam",
+      "country": "NL"
+    },
+    "languages": [
+      "Sudanese Arabic",
+      "English"
+    ],
+    "medium": [
+      "shortwave",
+      "satellite-tv",
+      "web"
+    ],
+    "founded": 2008,
+    "funder": "donor",
+    "funder_note": "Government and charity grants plus private donations. US money made up nearly 70 per cent of its budget until it was withdrawn in January 2025.",
+    "profile": "On shortwave since 2 December 2008, first for Darfur and now for all of Sudan. The station puts its shortwave audience at 2.3 million.",
+    "restrictions": [
+      {
+        "instrument": "ban",
+        "by": "Government of Sudan",
+        "date": "by 2011",
+        "detail": "Outlawed over its coverage of Darfur. Three of its journalists were in custody on antistate charges in December 2011.",
+        "source": "https://cpj.org/2012/02/attacks-on-the-press-in-2011-sudan/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Ninety minutes of shortwave a day, partly restored after the 2025 cuts.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "dabangasudan.org broadcasts",
+        "url": "https://www.dabangasudan.org/en/broadcasts"
+      },
+      {
+        "kind": "youtube",
+        "label": "Dabanga on YouTube",
+        "url": "https://www.youtube.com/user/darfurradio"
+      },
+      {
+        "kind": "page",
+        "label": "Dabanga on SoundCloud",
+        "url": "https://soundcloud.com/radio-dabanga"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Sudanese morning",
+        "detail": "7315 kHz from the Vatican’s transmitter near Rome and 11640 kHz from Madagascar, 04:30–05:00 UTC daily.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              7315
+            ],
+            "utc": "04:30–05:00",
+            "site": "Vatican"
+          },
+          {
+            "khz": [
+              11640
+            ],
+            "utc": "04:30–05:00",
+            "site": "Madagascar"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Sudanese evening",
+        "detail": "11640 kHz from the Vatican’s transmitter and 15550 kHz from Madagascar, 17:00–18:00 UTC daily.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              11640
+            ],
+            "utc": "17:00–18:00",
+            "site": "Vatican"
+          },
+          {
+            "khz": [
+              15550
+            ],
+            "utc": "17:00–18:00",
+            "site": "Madagascar"
+          }
+        ]
+      },
+      {
+        "kind": "satellite",
+        "label": "Eutelsat 8 West B, 8° West",
+        "detail": "12604 MHz, vertical, symbol rate 27500, FEC 7/8. Television. The station’s notice dates from July 2019 and was still posted.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.dabangasudan.org/wp-content/uploads/2026/06/Annual-Report-2025.pdf",
+      "https://www.dabangasudan.org/en/about-us",
+      "https://www.dabangasudan.org/en/all-news/article/sudan-radio-dabanga-marks-18-years-of-broadcasting-and-connecting-with-listeners",
+      "http://www.hfcc.org/data/b26/"
+    ]
+  },
+  {
+    "id": "radio-tamazuj",
+    "name": "Radio Tamazuj",
+    "aka": [
+      "راديو تمازج"
+    ],
+    "group": "desk",
+    "region": "africa",
+    "home": "SS",
+    "home_label": "South Sudan and Sudan",
+    "based": {
+      "city": "",
+      "country": "",
+      "note": "In exile; it does not publish a location"
+    },
+    "languages": [
+      "Juba Arabic",
+      "English",
+      "Arabic"
+    ],
+    "medium": [
+      "shortwave",
+      "web"
+    ],
+    "founded": 2011,
+    "funder": "donor",
+    "funder_note": "Founded and long funded by the Dutch charity Free Press Unlimited. A grant from USAID ended in 2025; it now asks the public for money.",
+    "profile": "Named after the Arabic for “intermingling”, it covers South Sudan and the borderlands. Its separate programme for Sudan ended with the US grant.",
+    "restrictions": [
+      {
+        "instrument": "other",
+        "by": "Government of South Sudan",
+        "date": "2015",
+        "detail": "A crackdown on independent media drove the entire editorial staff out of the country, according to Free Press Unlimited.",
+        "source": "https://kq.freepressunlimited.org/evidence/radio-tamazuj-part-of-the-solution/"
+      },
+      {
+        "instrument": "block",
+        "by": "South Sudan’s information ministry",
+        "date": "2017-07-17",
+        "detail": "Blocked its website with three others over content the minister called “subversive”.",
+        "source": "https://cpj.org/2017/07/south-sudan-authorities-block-access-to-at-least-f/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Morning and evening programmes for 23 December 2026 were on its site.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "radiotamazuj.org broadcasts",
+        "url": "https://www.radiotamazuj.org/en/broadcasts"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Morning",
+        "detail": "7315 kHz from the Vatican’s transmitter near Rome and 11615 kHz from Madagascar, 04:00–04:30 UTC, Tuesday to Friday.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              7315
+            ],
+            "utc": "04:00–04:30",
+            "days": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "site": "Vatican"
+          },
+          {
+            "khz": [
+              11615
+            ],
+            "utc": "04:00–04:30",
+            "days": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "site": "Madagascar"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Evening",
+        "detail": "11615 and 15550 kHz, 16:00–16:30 UTC, Monday to Friday, from Madagascar.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              11615,
+              15550
+            ],
+            "utc": "16:00–16:30",
+            "days": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "site": "Madagascar"
+          }
+        ]
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.radiotamazuj.org/en/about-us",
+      "https://www.theaidreport.us/a-radio-broadcast-reporting-real-time-humanitarian-information-to-two-million",
+      "https://www.radiotamazuj.org/en/donations",
+      "http://www.hfcc.org/data/b26/"
+    ]
+  },
+  {
+    "id": "radio-erena",
+    "name": "Radio Erena",
+    "aka": [
+      "ሬድዮ ኤረና"
+    ],
+    "group": "desk",
+    "region": "africa",
+    "home": "ER",
+    "based": {
+      "city": "Paris",
+      "country": "FR"
+    },
+    "languages": [
+      "Tigrinya",
+      "Arabic"
+    ],
+    "medium": [
+      "satellite-radio",
+      "web"
+    ],
+    "founded": 2009,
+    "funder": "donor",
+    "funder_note": "Private donors and US and European charities, with backing from Reporters Without Borders, which helped found it.",
+    "profile": "Broadcasts to a country Reporters Without Borders ranks last of 180 for press freedom. The team shrank from six to three in the year to November 2024.",
+    "restrictions": [
+      {
+        "instrument": "jam",
+        "by": "Unknown; a complaint was filed in Paris against persons unknown",
+        "date": "2012-08-14",
+        "detail": "A pirate signal jammed its satellite channel until the operator, Arabsat, dropped it. The website was attacked two weeks later. Reporters Without Borders says its signal is still often jammed.",
+        "source": "https://rsf.org/en/complaint-filed-paris-about-jamming-radio-erena"
+      },
+      {
+        "instrument": "other",
+        "by": "Eritrean officials",
+        "date": "2012",
+        "detail": "Accused it of inciting violence against government representatives, according to Reporters Without Borders. All private media were closed in 2001.",
+        "source": "https://www.modernghana.com/news/1355941/radio-erena-eritreas-voice-of-hope-under-threat.html"
+      }
+    ],
+    "status": "unknown",
+    "status_note": "Reporters Without Borders’ 2026 country page describes it as working. We could not confirm a broadcast: its site refuses automated visits.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "erena.org",
+        "url": "https://erena.org/",
+        "refuses_robots": true
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://rsf.org/en/country/eritrea",
+      "https://rsf.org/en/10-year-old-radio-erena-still-only-source-independent-news-eritreans"
+    ]
+  },
+  {
+    "id": "radio-marti",
+    "name": "Radio and TV Martí",
+    "aka": [
+      "Martí Noticias"
+    ],
+    "group": "desk",
+    "region": "cuba",
+    "home": "CU",
+    "based": {
+      "city": "Doral, Florida",
+      "country": "US"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "medium": [
+      "shortwave",
+      "medium-wave",
+      "tv",
+      "web"
+    ],
+    "founded": 1985,
+    "funder": "us-gov",
+    "funder_note": "The US government directly, through the Office of Cuba Broadcasting. It is a federal operation, unlike RFE/RL and Radio Free Asia, which are grant-funded companies.",
+    "profile": "A US government service aimed at Cuba. It fell silent in March 2025, returned to the air within a fortnight without its shortwave signal, and got that back on 27 June 2025.",
+    "restrictions": [
+      {
+        "instrument": "jam",
+        "by": "Cuban authorities",
+        "date": "standing",
+        "detail": "Medium wave is jammed; shortwave is harder to block. A US audit in 2009 described the shortwave signal as partly jammed.",
+        "source": "https://www.yahoo.com/news/articles/radio-marti-back-air-why-182656445.html"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Radio and television both playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Radio Martí, live",
+        "url": "https://ocb-ingest.akamaized.net/hls/live/2037033/152_137R/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "hls",
+        "label": "TV Martí, live",
+        "url": "https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "martinoticias.com live audio",
+        "url": "https://www.martinoticias.com/live/audio"
+      },
+      {
+        "kind": "shortwave",
+        "label": "Night in Cuba",
+        "detail": "6030 and 7355 kHz, 00:00–13:00 UTC, from Greenville, North Carolina.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              6030,
+              7355
+            ],
+            "utc": "00:00–13:00",
+            "site": "North Carolina"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Day in Cuba",
+        "detail": "11860 kHz, 12:00–24:00 UTC, 11930 kHz, 13:00–24:00 UTC, and 13570 kHz, 14:00–24:00 UTC.",
+        "verified": "2026-12-23",
+        "slots": [
+          {
+            "khz": [
+              11860
+            ],
+            "utc": "12:00–24:00",
+            "site": "North Carolina"
+          },
+          {
+            "khz": [
+              11930
+            ],
+            "utc": "13:00–24:00",
+            "site": "North Carolina"
+          },
+          {
+            "khz": [
+              13570
+            ],
+            "utc": "14:00–24:00",
+            "site": "North Carolina"
+          }
+        ]
+      },
+      {
+        "kind": "shortwave",
+        "label": "Medium wave",
+        "detail": "1180 kHz, 24 hours, as listed by EiBi.",
+        "verified": "2026-12-23"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.aol.com/radio-mart-resumes-broadcasting-cuba-202626379.html",
+      "https://swling.com/blog/tag/radio-marti/",
+      "https://www.gao.gov/assets/a285004.html",
+      "http://www.hfcc.org/data/b26/"
+    ]
+  },
+  {
+    "id": "klubradio",
+    "name": "Klubrádió",
+    "aka": [],
+    "group": "comparison",
+    "why_here": "It never left. The instrument used against it, a licence refused, is the same one that drives others abroad.",
+    "region": "comparison",
+    "home": "HU",
+    "based": {
+      "city": "Budapest",
+      "country": "HU"
+    },
+    "languages": [
+      "Hungarian"
+    ],
+    "medium": [
+      "web"
+    ],
+    "founded": 1999,
+    "funder": "private",
+    "funder_note": "Listener donations and advertising. In April 2026 it told listeners that its spring appeal had raised enough for another half-year.",
+    "profile": "A talk station critical of Viktor Orbán’s governments. It lost its FM frequency in Budapest in 2021 and carried on as a web station.",
+    "restrictions": [
+      {
+        "instrument": "licence",
+        "by": "Hungary’s Media Council",
+        "date": "2020-09",
+        "detail": "Refused to renew its right to 92.9 MHz, citing breaches of a monthly reporting rule, then rejected its new bid. On 26 February 2026 the EU’s Court of Justice ruled that Hungary had broken EU law.",
+        "source": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-02/cp260019en.pdf"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Online. Hungary’s new government replaced the head of the media regulator on 1 July 2026; we found no announcement of an FM return.",
+    "hear": [
+      {
+        "kind": "page",
+        "label": "klubradio.hu",
+        "url": "https://www.klubradio.hu/"
+      },
+      {
+        "kind": "youtube",
+        "label": "Klubrádió live on YouTube",
+        "url": "https://www.youtube.com/c/klubradiotv/live"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://cpj.org/2021/11/hungary-klubradio-andras-arato-loss-broadcast-license/",
+      "https://www.klubradio.hu/tamogatas",
+      "https://cpj.org/2026/07/hungarys-initial-media-reforms-are-promising-but-lasting-safeguards-still-needed/"
+    ]
+  },
+  {
+    "id": "al-jazeera",
+    "name": "Al Jazeera",
+    "aka": [
+      "الجزيرة"
+    ],
+    "group": "comparison",
+    "why_here": "Its home state, Qatar, pays for it. The bans listed here came from other authorities.",
+    "region": "comparison",
+    "home": "QA",
+    "based": {
+      "city": "Doha",
+      "country": "QA"
+    },
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "medium": [
+      "satellite-tv",
+      "web"
+    ],
+    "funder": "state-broadcaster",
+    "funder_note": "The state of Qatar.",
+    "profile": "A state-funded broadcaster banned by two authorities across one conflict: Israel, and for five months the Palestinian Authority.",
+    "restrictions": [
+      {
+        "instrument": "ban",
+        "by": "Government of Israel",
+        "date": "2024-05",
+        "detail": "Closed its offices and blocked its broadcasts and sites under a law passed on 1 April 2024. A Tel Aviv court approved the latest 90-day extension in late October 2026.",
+        "source": "https://www.middleeasteye.net/live-blog/live-blog-update/tel-aviv-court-extends-al-jazeera-ban-90-days"
+      },
+      {
+        "instrument": "closure",
+        "by": "Israeli military",
+        "date": "2024-09",
+        "detail": "Raided its office in Ramallah, in the occupied West Bank, and shut it for 45 days. The order was later renewed.",
+        "source": "https://www.aljazeera.com/amp/news/2025/1/7/israel-extends-closure-of-al-jazeera-office-in-occupied-west-bank"
+      },
+      {
+        "instrument": "ban",
+        "by": "Palestinian Authority",
+        "date": "2025-01-01",
+        "detail": "Suspended its West Bank operations for “inciting material”. President Mahmoud Abbas lifted the ban on 12 May 2025.",
+        "source": "https://cpj.org/2025/01/cpj-urges-palestinian-authority-to-lift-ban-on-al-jazeeras-operations-in-west-bank/"
+      }
+    ],
+    "status": "onair",
+    "status_note": "Live audio playing when checked.",
+    "hear": [
+      {
+        "kind": "hls",
+        "label": "Al Jazeera Arabic, audio",
+        "url": "https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8",
+        "via": "station"
+      },
+      {
+        "kind": "page",
+        "label": "aljazeera.net live player",
+        "url": "https://www.aljazeera.net/live"
+      },
+      {
+        "kind": "youtube",
+        "label": "Al Jazeera on YouTube",
+        "url": "https://www.youtube.com/@aljazeera"
+      }
+    ],
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.middleeasteye.net/news/israel-extends-restrictions-under-law-targeting-foreign-broadcasters",
+      "https://cpj.org/2024/04/cpj-urges-netanyahu-government-not-to-shut-down-al-jazeera-in-israel/",
+      "https://cpj.org/2026/01/cpj-calls-on-israel-to-lift-ban-on-foreign-journalists-and-stop-targeting-broadcasters/"
+    ]
+  }
+]
